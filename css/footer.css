@@ -1,0 +1,320 @@
+
+
+body {
+  font-family: 'Pretendard Variable', sans-serif;
+}
+
+summary {
+  list-style: none;
+}
+
+.footer {
+  font-size: 0.9rem;
+  border-top: 1px solid #ddd;
+  color: #333;
+  background: #fafafa;
+  padding: 5px 10px;
+}
+
+
+.notice_area {
+  display: flex;
+  align-items: center;
+  padding-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #dadada;
+  margin-bottom: 3px;
+}
+
+
+.notice_title {
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+
+
+.notice_slider {
+  overflow: hidden;
+  height: 20px;
+  flex: 1;
+  position: relative;
+}
+
+.notice_items {
+  transition: all 0.5s;
+}
+
+
+.notice_items li {
+  height: 20px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+
+.notice_controls {
+  display: flex;
+  gap: 5px;
+  margin-left: 10px;
+}
+
+
+.notice_btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+
+.footer_top {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer_section h4 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.footer_section li {
+  margin-bottom: 8px;
+}
+
+
+
+.inquiry_btn {
+  background: none;
+  border: 1px solid #a8a8a8;
+  width: 100px;
+  height: 30px;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+
+
+.footer_bottom {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 70px;
+}
+
+
+.footer_links a {
+  margin-right: 10px;
+  color: #333;
+}
+
+.footer_links a:hover {
+  color: #4991CE;
+}
+
+
+.footer_links02 {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.footer_links02 a {
+  margin-right: 10px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+
+.footer_social {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer_social i {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.footer_social select {
+  width: 100px;
+  height: 30px;
+  margin-left: 5px;
+}
+
+
+.pc_only {
+  display: none;
+}
+
+
+.mobile_only {
+  display: block;
+}
+
+
+.mobile_only p {
+  margin-bottom: 10px;
+}
+
+
+.mobile_only p:nth-child(2) {
+  margin-top: 10px;
+}
+
+
+details.mobile_only {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  position: relative;
+  cursor: pointer;
+}
+
+
+
+details.mobile_only summary {
+  font-weight: bold;
+  padding-right: 20px;
+  position: relative;
+  padding-bottom: 3px;
+}
+
+
+
+details.mobile_only summary::-webkit-details-marker {
+  display: none;
+}
+
+
+
+details.mobile_only summary::after {
+  content: "▼";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.5rem;
+  color: #999;
+  transition: transform 0.3s;
+}
+
+details[open] summary::after {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+
+
+.footer_last {
+  display: none;
+}
+
+
+
+@media all and (min-width:601px) {
+
+
+.footer_social i {
+  font-size: 1.8rem;
+  color: #707070;
+}
+
+
+
+}
+
+
+
+
+/* ---------- PC 이상 ----------- */
+
+@media (min-width: 769px) {
+
+  .footer_top {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .footer_bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .pc_only {
+    display: block;
+  }
+
+  .mobile_only {
+    display: none;
+  }
+
+  details.mobile_only {
+    display: none;
+  }
+
+  .footer_section {
+    flex: 1;
+  }
+
+ .pc_only h4 {
+  margin-top: 10px;
+ }
+
+.footer_links02 {
+  display: none;
+}
+
+.footer_last {
+  display: block;
+  line-height: 20px;
+  font-size: 0.8rem;
+  margin-top: -30px;
+}
+
+
+}
+
+/* ------ 와이드 PC 이상  ------ */
+@media all and (min-width:1071px) {
+
+.notice_area {
+  width: 1070px;
+  margin:  0 auto;
+}
+
+.footer_top {
+  width: 1070px;
+  margin:  0 auto;
+}
+
+.pc_only p {
+  margin-bottom: 5px;
+}
+
+.footer_bottom {
+  width: 1070px;
+  margin:  0 auto;
+  margin-top: 30px;
+}
+
+.footer_social select {
+  width: 150px;
+}
+
+.footer_last {
+  width: 1070px;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-size: 0.73rem;
+}
+
+
+}

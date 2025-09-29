@@ -1,0 +1,1552 @@
+body {
+    font-family: 'Pretendard Variable', sans-serif;
+}
+
+/* ----------- */
+
+.sub_banner img {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+
+.sub_title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.benefit_box {
+    margin-bottom: 60px;
+}
+
+
+.benefit {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.bn_txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 80px;
+    border-radius: 10px;
+    background-color: #E4F0FA;
+    padding: 0 10px;
+}
+
+.bn_txt p:nth-child(1) {
+    font-weight: 600;
+    color: #005AA7;
+    margin-bottom: 5px;
+}
+
+.bn_txt p:nth-child(2) {
+    font-size: 0.9rem;
+}
+
+/* ------ 태블릿 이상  ------ */
+
+@media all and (min-width:601px) {
+
+    .sub_banner {
+        margin-bottom: 60px;
+    }
+
+
+
+    .sub_title {
+        font-size: 1.3rem;
+        margin-bottom: 30px;
+        line-height: 26px;
+    }
+
+    .benefit_box {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin-bottom: 70px;
+    }
+
+
+    .benefit {
+        position: relative;
+        width: calc(50% - 5px);
+        margin-bottom: 50px;
+    }
+
+    .bn_txt {
+        height: 100px;
+        padding-left: 130px;
+        border-radius: 35% 10px 10px 35%;
+    }
+
+    .bn_img {
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 1;
+    }
+
+}
+
+
+/* ------ PC 이상  ------ */
+@media all and (min-width:769px) {
+
+    .sub_title {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+        line-height: 28px;
+    }
+
+
+    .benefit_box {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 20px;
+        margin-top: 70px;
+    }
+
+
+    .benefit {
+        display: flex;
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        width: 25%;
+        margin-bottom: 30px;
+    }
+
+    .bn_img {
+        width: calc(1070 / 4);
+        height: 140px;
+        overflow: hidden;
+        z-index: 2;
+        position: relative;
+    }
+
+    .bn_txt {
+        width: calc(1070 / 4);
+        height: 200px;
+        position: relative;
+        top: -60px;
+        background-color: #E4F0FA;
+        border-radius: 10px;
+        text-align: center;
+        z-index: 1;
+        padding: 0;
+    }
+
+
+    .sub_title {
+        font-size: 1.3rem;
+    }
+
+
+}
+
+
+/* ------ 와이드 PC 이상  ------ */
+@media all and (min-width:1071px) {
+
+    .benefit_box {
+        width: 1070px;
+        margin: 0 auto;
+    }
+}
+
+/* ------- */
+
+
+
+.sub_intro_box {
+    background-color: #F7FBF4;
+    margin-bottom: 50px;
+    padding-bottom: 10px;
+}
+
+
+.sub_intro {
+    margin-bottom: 40px;
+}
+
+.sub_intro_box .sub_title {
+    padding-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.si_img {
+    width: 95%;
+    margin: 0 auto;
+    height: 250px;
+    margin-bottom: 10px;
+}
+
+
+.si_img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.si_txt p {
+    text-align: center;
+    padding: 0 30px;
+}
+
+.si_txt p:nth-child(1) {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.si_txt p:nth-child(2) {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+
+/* ------ 태블릿 고유  ------ */
+
+@media all and (min-width:601px) and (max-width:768px) {
+
+    .sub_intro_wrap {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 10px;
+        scrollbar-width: none;
+
+    }
+
+    .sub_intro_box {
+        margin-bottom: 80px;
+    }
+
+
+
+    .sub_intro {
+        flex: 0 0 auto;
+        width: calc(100vw / 2.5);
+        scroll-snap-align: start;
+
+    }
+
+
+
+
+}
+
+
+/* ------ PC 이상  ------ */
+@media all and (min-width:769px) {
+
+
+    .sub_intro_box {
+        padding-bottom: 30px;
+        margin-bottom: 100px;
+
+    }
+
+
+
+    .sub_intro_box .sub_title {
+        padding-top: 60px;
+        margin-bottom: 40px;
+    }
+
+
+
+    .si_img {
+        margin: 0 auto;
+        width: 70%;
+        height: 400px;
+        margin-bottom: 20px;
+    }
+
+
+    .si_img img {
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+
+    .si_txt p {
+        text-align: center;
+        padding: 0 60px;
+        font-size: 1.1rem;
+    }
+
+
+
+}
+
+
+/* ------ 와이드 PC 이상  ------ */
+@media all and (min-width:1071px) {
+
+    .sub_banner {
+        margin-bottom: 90px;
+    }
+
+
+    .sub_intro_box {
+        width: 1070px;
+        margin: 0 auto;
+        margin-bottom: 70px;
+    }
+
+
+    .benefit_box {
+        margin-bottom: 50px;
+    }
+
+
+
+}
+
+
+/* -------- */
+
+.sub_deal_box {
+    margin-bottom: 50px;
+}
+
+.deal_title {
+    position: relative;
+}
+
+.deal_bg img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.deal_inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    white-space: nowrap;
+}
+
+.deal_logo {
+    display: flex;
+    align-items: center;
+    margin: 8px;
+}
+
+.logo_white {
+    margin-right: 10px;
+}
+
+.logo_white img {
+    width: 100px;
+}
+
+.deal_x {
+    margin-right: 10px;
+}
+
+.sub_deal {
+    border: 3px solid #4991CE;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+    align-items: center;
+}
+
+.sd_content {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+}
+
+.sd_content_top {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    font-size: 1.2rem;
+    align-items: center;
+    white-space: nowrap;
+    font-weight: 600;
+    width: 100%;
+}
+
+.sd_date {
+    font-size: 0.8rem;
+    width: 100%;
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 15px;
+}
+
+.sd_schedule_title {
+    width: 100%;
+    font-size: 0.9rem;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    padding-left: 10px;
+    box-sizing: border-box;
+}
+
+.flight_schedule_detail {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.flight_row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.sd_start {
+    display: inline-block;
+    padding: 3px 15px;
+    border-radius: 5px;
+    background-color: #4991CE;
+    font-size: 0.9rem;
+}
+
+.sd_start a {
+    color: white;
+}
+
+.flight_info {
+    font-size: 0.9rem;
+    color: #333;
+    white-space: nowrap;
+}
+
+.flight_info .fa-solid {
+    margin: 0 30px;
+    color: #363636;
+}
+
+.flight_txt_wrap {
+    display: flex;
+    gap: 25px;
+}
+
+.flight_txt_wrap P:last-child {
+    font-weight: 600;
+}
+
+
+
+.sd_price {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.sd_price p:first-child {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #4991CE;
+}
+
+.sd_price p:last-child {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.sd_btn {
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.sd_btn a {
+    display: block;
+    background-color: #000000;
+    color: white;
+    padding: 15px 0;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.sub_deal_box_pc {
+    display: none;
+}
+
+.sd_start_tab {
+    display: none;
+}
+
+
+
+/* ------ 태블릿 이상  ------ */
+
+@media all and (min-width:601px) {
+
+
+    .sub_deal_box {
+        margin-bottom: 80px;
+    }
+
+
+
+    .sub_deal {
+        padding: 30px;
+    }
+
+
+    .sd_content_wrapper {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .flight_info_main {
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+
+    }
+
+    .sd_content_top {
+        justify-content: flex-start;
+        font-size: 1.5rem;
+    }
+
+    .sd_date {
+        text-align: left;
+        margin-top: 10px;
+        font-size: 0.95rem;
+        margin-left: 20px;
+    }
+
+    .flight_schedule_area {
+        flex-basis: 50%;
+        flex-shrink: 0;
+        flex-grow: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+
+    .sd_schedule_title {
+        text-align: left;
+        padding-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .flight_schedule_detail {
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .flight_row {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .flight_info {
+        display: block;
+        white-space: nowrap;
+        font-size: 0.95rem;
+    }
+
+    .sd_start {
+        font-size: 1rem;
+        padding: 5px 18px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sd_action_area {
+        margin-top: 20px;
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .sd_price {
+        text-align: center;
+        font-size: 2.2rem;
+    }
+
+    .sd_btn a {
+        max-width: 250px;
+        padding: 15px 30px;
+    }
+
+    .sd_start {
+        display: none;
+    }
+
+
+    .sd_start_tab {
+        display: block;
+        padding: 3px 15px;
+        border-radius: 5px;
+        background-color: #4991CE;
+        font-size: 0.9rem;
+    }
+
+    .sd_start_tab a {
+        color: white;
+    }
+
+
+
+
+}
+
+
+
+/* ------ PC 이상  ------ */
+@media all and (min-width:769px) {
+
+    .deal_bg_pc img {
+        display: none;
+    }
+
+
+    .deal_inner2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-bottom: 30px;
+        align-items: center;
+        font-size: 1.5rem;
+        font-weight: 600;
+    }
+
+    .sub_deal_box_mobile {
+        display: none;
+    }
+
+    .sub_deal_box_pc {
+        display: block;
+        margin-bottom: 120px;
+    }
+
+    .deal_pc_inner_box {
+        display: flex;
+        flex-direction: column;
+        width: 600px;
+        height: auto;
+        max-width: 90%;
+        margin: 0 auto;
+        border: 3px solid #4991CE;
+        border-radius: 10px;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .deal_pc_top_banner {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0 20px;
+        box-sizing: border-box;
+        height: 60px;
+    }
+
+    .deal_bg_pc {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #4991CE;
+        opacity: 0.9;
+    }
+
+    .deal_inner_pc h3 {
+        position: absolute;
+        top: 15px;
+        left: 35px;
+        color: white;
+    }
+
+    .deal_title_pc {
+        font-size: 1.5rem;
+        font-weight: bold;
+        text-align: left;
+    }
+
+    .deal_txt_pc {
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+
+    .deal_pc_content_area {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        padding: 30px;
+        background-color: white;
+        position: relative;
+    }
+
+    .deal_pc_flight_main_info {
+        text-align: left;
+        margin-bottom: 20px;
+    }
+
+    .sd_content_top_pc {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.8rem;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+
+    .sd_content_top_pc .fa-solid {
+        font-size: 1.5rem;
+        color: #363636;
+    }
+
+    .sd_date_pc {
+        font-size: 0.9rem;
+        color: #666;
+        margin-top: 8px;
+    }
+
+    .deal_pc_schedule_buttons {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .deal_schedule_title_pc {
+        font-size: 0.9rem;
+        color: #333;
+        margin-bottom: 10px;
+        text-align: right;
+    }
+
+    .deal_flight_schedule_detail_pc {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-end;
+    }
+
+    .sd_start_pc {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 5px;
+        background-color: #f0f0f0;
+        font-size: 0.85rem;
+        color: #333;
+        white-space: nowrap;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    .sd_start_pc:hover {
+        display: block;
+        background-color: #4991CE;
+
+    }
+
+    .sd_start_pc:hover a {
+        color: white;
+
+    }
+
+
+
+
+    .sd_start_pc a {
+        color: #333;
+    }
+
+
+    .sd_action_area_pc {
+        width: 100%;
+        margin-top: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .sd_price_pc {
+        text-align: right;
+        margin-top: 10px;
+        margin-bottom: 40px;
+    }
+
+    .sd_price_pc p:first-child {
+        font-size: 2.2rem;
+        font-weight: bold;
+        color: #4991CE;
+    }
+
+    .sd_price_pc p:last-child {
+        font-size: 0.9rem;
+        color: #666;
+    }
+
+    .sd_btn_pc {
+        width: 100%;
+        text-align: center;
+    }
+
+    .sd_btn_pc a {
+        display: block;
+        background-color: #000000;
+        color: white;
+        padding: 15px 50px;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        width: 90%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+
+
+
+}
+
+
+/* ------ 와이드 PC 이상  ------ */
+@media all and (min-width:1071px) {
+
+
+
+    .sub_deal_box {
+        width: 1070px;
+        margin: 0 auto;
+        margin-bottom: 80px;
+    }
+
+
+
+
+
+}
+
+
+
+/* ---------  */
+
+.content_wrap {
+    background-color: #E7F4FD;
+    margin-bottom: 70px;
+    padding-bottom: 10px;
+}
+
+.sub_tour_box .sub_title {
+    padding-top: 20px;
+}
+
+.sub_tour_wrap {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sub_tour {
+    width: calc(50% - 5px);
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.st_img>img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.st_txt p:nth-child(1) {
+    font-size: 0.9rem;
+    margin: 5px;
+}
+
+
+.sub_star {
+    float: left;
+    color: #FFB056;
+    margin-right: 3px;
+    margin-top: 2px;
+    font-size: 0.7rem;
+}
+
+.st_txt p:nth-child(3) {
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+}
+
+.st_txt p:nth-child(4) {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.st_txt p:nth-child(5) {
+    font-size: 0.7rem;
+    color: #555;
+}
+
+.st_tag {
+    width: 90px;
+    height: 25px;
+    background-color: #E6D7FE;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    text-align: center;
+    line-height: 25px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: #8238FA;
+    font-weight: 600;
+}
+
+
+
+.st_btn {
+    display: block;
+    width: 180px;
+    height: 30px;
+    border: 1px solid #a3a3a3;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 15px;
+    margin-bottom: 70px;
+    background-color: white;
+    color: #2c2c2c;
+    cursor: pointer;
+}
+
+.st_btn:hover {
+    background-color: #4991CE;
+    border: 1px solid #4991CE;
+}
+
+.st_btn:hover a {
+color: white;
+}
+
+
+.hd_wish_check {
+    display: none;
+}
+
+.hd_wish {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.hd_wish img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.st_mobile {
+    display: none;
+}
+
+
+
+/* ------ 태블릿 이상  ------ */
+
+@media all and (min-width:601px) {
+
+
+    .st_mobile {
+        display: block;
+    }
+
+
+    .content_wrap {
+        margin-bottom: 70px;
+    }
+
+
+    .st_img>img {
+        height: 380px;
+    }
+
+
+    .st_txt p:nth-child(1) {
+        font-size: 1rem;
+
+    }
+
+    .sub_star {
+        font-size: 0.8rem;
+    }
+
+    .st_txt p:nth-child(3) {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+
+    .st_txt p:nth-child(5) {
+        font-size: 0.8rem;
+    }
+
+    .st_tag {
+        width: 80px;
+        height: 25px;
+        line-height: 25px;
+        border-radius: 5px;
+        font-size: 0.8rem;
+    }
+
+    .st_btn {
+        width: 230px !important;
+        height: 35px !important;
+        line-height: 35px !important;
+        border-radius: 10px !important;
+        margin-top: 20px !important;
+    }
+
+    .hd_wish {
+        width: 45px;
+        height: 45px;
+    }
+
+    .sub_tour_wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-start;
+    }
+
+    .sub_tour {
+        width: calc((100% - 30px) / 4);
+        box-sizing: border-box;
+        margin-bottom: 40px;
+    }
+
+    .st_img>img {
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+
+}
+
+
+/* ------ PC 이상  ------ */
+@media all and (min-width:769px) {
+
+
+    .sub_tour {
+        margin-bottom: 60px;
+    }
+
+    .st_tag {
+        width: 100px;
+        height: 30px;
+        line-height: 30px;
+        font-size: 0.9rem;
+        border-radius: 7px;
+    }
+
+    .st_btn {
+        width: 280px;
+        height: 40px;
+        line-height: 40px;
+    }
+
+
+    .content_wrap {
+        margin-bottom: 100px;
+    }
+
+
+}
+
+
+/* ------ 와이드 PC 이상  ------ */
+@media all and (min-width:1071px) {
+
+    .content_wrap {
+        width: 1070px;
+        margin: 0 auto;
+        margin-bottom: 80px;
+    }
+
+
+
+}
+
+
+/* --------- */
+
+
+.sh_wrap {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sub_hotel {
+    width: calc(50% - 5px);
+    position: relative;
+    margin-bottom: 40px;
+}
+
+
+.sh_img>img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.sh_pc {
+    display: none;
+}
+
+
+
+.sh_txt p:nth-child(1) {
+    font-size: 0.9rem;
+    margin: 5px;
+}
+
+
+.sub_star {
+    float: left;
+    color: #FFB056;
+    margin-right: 3px;
+    margin-top: 2px;
+    font-size: 0.7rem;
+}
+
+.sh_txt p:nth-child(3) {
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+}
+
+.sh_txt p:nth-child(4) {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.sh_txt p:nth-child(5) {
+    font-size: 0.7rem;
+    color: #555;
+}
+
+.sh_txt span {
+    float: left;
+    color: #4991CE;
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.sh_first {
+    color: black !important;
+    font-size: 1rem !important;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.sh_first02 {
+    font-size: 0.7rem;
+    color: #555;
+}
+
+
+.sh_tag {
+    width: 65px;
+    height: 25px;
+    background-color: #E7F4FD;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    text-align: center;
+    line-height: 25px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: #2A8EDE;
+    font-weight: 600;
+}
+
+
+.st_btn {
+    width: 180px;
+    height: 30px;
+    border: 1px solid #a3a3a3;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 15px;
+    margin-bottom: 70px;
+    background-color: white;
+    color: #2c2c2c;
+    display: block;
+}
+
+
+.sh_mobile {
+    display: none;
+}
+
+
+
+/* ------ 태블릿 이상  ------ */
+
+@media all and (min-width:601px) {
+
+
+    .sh_mobile {
+        display: block;
+    }
+
+
+
+    .sh_wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-start;
+    }
+
+    .sub_hotel {
+        width: calc((100% - 30px) / 4) !important;
+        aspect-ratio: 1 / 1;
+        position: relative;
+        box-sizing: border-box;
+        margin-bottom: 40px;
+    }
+
+    .sh_img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+
+
+    .sh_img>img {
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+
+    .sh_txt p:nth-child(1) {
+        font-size: 1rem;
+    }
+
+    .sub_star {
+        font-size: 0.8rem;
+    }
+
+    .sh_txt p:nth-child(3) {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+
+
+
+    .sh_tag {
+        width: 80px !important;
+        height: 25px !important;
+        line-height: 25px !important;
+        border-radius: 5px !important;
+        font-size: 0.8rem;
+    }
+
+
+
+    .st_btn {
+        width: 280px;
+        height: 40px;
+        line-height: 40px;
+    }
+}
+
+
+/* ------ PC 이상  ------ */
+@media all and (min-width:769px) {
+
+
+    .sh_wrap {
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+
+
+    .sub_hotel {
+        width: calc((100% - 30px) / 4) !important;
+        margin-bottom: 60px;
+        aspect-ratio: 1 / 1 !important;
+    }
+
+    .sh_tag {
+        width: 130px;
+        height: 35px;
+        line-height: 35px;
+    }
+
+
+
+    .sh_pc {
+        display: block;
+    }
+
+
+
+}
+
+
+
+
+/* ---------- */
+
+
+.similar_box {
+    margin-bottom: 50px;
+}
+
+.similar_wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px 0;
+}
+
+
+.similar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+
+.similar.reverse {
+    flex-direction: row-reverse;
+}
+
+
+.sm_img {
+    width: 40vw;
+    height: 40vw;
+    cursor: pointer;
+}
+
+
+.sm_img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sm_txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #E4F0FA;
+    border-radius: 15px;
+    width: calc(50% - 10px);
+    height: 120px;
+    padding-left: 35px;
+    margin: 0 10px;
+}
+
+
+.sm_hash {
+    margin-top: 5px;
+    display: flex;
+    gap: 10px;
+    font-size: 0.8rem;
+    color: #555;
+}
+
+
+
+/* ------ 태블릿 이상  ------ */
+
+@media all and (min-width:601px) {
+
+
+    .similar_box {
+        margin-bottom: 90px;
+    }
+
+    .similar_wrap {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+
+    .similar {
+        width: calc(50% - 5px);
+        align-items: center;
+    }
+
+
+    .similar.reverse {
+        flex-direction: row;
+    }
+
+    .sm_img {
+        width: 20vw;
+        height: 20vw;
+    }
+
+
+
+    .sm_img img {
+        border-radius: 50%;
+    }
+
+
+
+    .sm_txt {
+        width: 40%;
+        padding: 30px;
+        height: auto;
+        text-align: center;
+    }
+
+
+    .similar div:nth-child(1) {
+        margin-bottom: 30px;
+    }
+
+    .sm_hash {
+        justify-content: center;
+    }
+
+}
+
+
+
+
+/* ------ PC 이상  ------ */
+@media all and (min-width:769px) {
+
+
+    .similar_box {
+        margin-bottom: 80px;
+    }
+
+
+    .similar_wrap {
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+
+
+    .similar {
+        width: calc(25% - 5px);
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+
+    .similar.reverse {
+        flex-direction: column;
+    }
+
+
+    .sm_img {
+        width: 100%;
+        height: 250px;
+    }
+
+
+    .sm_img img {
+        border-radius: 15px;
+    }
+
+
+    .sm_txt {
+        width: 100%;
+        height: 100px;
+        text-align: center;
+        background: none;
+        padding: 0;
+        margin-top: -30px;
+    }
+
+
+    .sm_hash {
+        padding-top: 10px;
+        margin: 0 auto;
+    }
+
+}
+
+
+/* ------ 와이드 PC 이상  ------ */
+@media all and (min-width:1071px) {
+
+    .similar_box {
+        width: 1070px;
+        margin: 0 auto;
+        margin-bottom: 80px;
+    }
+
+
+
+
+}

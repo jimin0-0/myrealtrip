@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0, user-scalable=no">
+    <title>Myrealtrip</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/header.css">
+
+    <!-- font -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" />
+    <!-- font_awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <script src="./js/header.js" defer></script>
+</head>
+
+
+
+<body>
+
+
+    <header class="desktop_header">
+        <div class="header_top_pc">
+            <a href="#!" class="logo_pc"><img src="./images/logo.svg" alt=""></a>
+            <div class="search_input_pc">
+                <input type="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="header_icons_pc">
+                <a href="#!"><i class="fa-regular fa-clock"></i><span>최근 본</span></a>
+                <a href="#!"><i class="fa-regular fa-bookmark"></i><span>찜</span></a>
+            </div>
+            <a href="#!" class="login_signup_btn_pc">로그인 및 회원가입</a>
+        </div>
+
+        <nav class="main_nav_pc">
+            <div class="desktop_menu_toggle">
+                <button id="desktop_full_menu_btn">
+                    <i class="fa-solid fa-bars"></i>
+                    <span>전체메뉴</span>
+                </button>
+            </div>
+            <ul class="desktop_nav_list">
+                <li><a href="#!">해외여행</a></li>
+                <li><a href="#!">국내여행</a></li>
+                <li><a href="#!">항공</a></li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">숙소</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">해외숙소</a></li>
+                        <li><a href="#!">국내숙소</a></li>
+                        <li><a href="#!">한인민박</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">투어·티켓</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">전체</a></li>
+                        <li><a href="#!">액티비티</a></li>
+                        <li><a href="#!">입장권</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">교통</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">렌터카</a></li>
+                        <li><a href="#!">유럽열차</a></li>
+                        <li><a href="#!">크루즈·페리</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">기획전</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">키즈</a></li>
+                        <li><a href="#!">해외 골프</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">이벤트</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">숙박 페스타</a></li>
+                        <li><a href="#!">할인 이벤트</a></li>
+                        <li><a href="#!">국내투어·해외특가</a></li>
+                        <li><a href="#!">호텔특가</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">여행준비</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">여행용품</a></li>
+                        <li><a href="#!">여행자 보험</a></li>
+                        <li><a href="#!">유심·이심</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="full_desktop_menu" id="fullDesktopMenu">
+            <div class="menu_grid_container">
+                <div class="menu_section">
+                    <h3><a href="#!">해외여행</a></h3>
+                    <ul>
+                        <li><a href="#!">도시별</a></li>
+                        <li><a href="#!">테마별</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">국내여행</a></h3>
+                    <ul>
+                        <li><a href="#!">제주</a></li>
+                        <li><a href="#!">서울</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">항공</a></h3>
+                    <ul>
+                        <li><a href="#!">해외항공</a></li>
+                        <li><a href="#!">국내항공</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">투어·티켓</a></h3>
+                    <ul>
+                        <li><a href="#!">전체</a></li>
+                        <li><a href="#!">액티비티</a></li>
+                        <li><a href="#!">입장권</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">숙소</a></h3>
+                    <ul>
+                        <li><a href="#!">해외숙소</a></li>
+                        <li><a href="#!">국내숙소</a></li>
+                        <li><a href="#!">한인민박</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">교통</a></h3>
+                    <ul>
+                        <li><a href="#!">렌터카</a></li>
+                        <li><a href="#!">유럽열차</a></li>
+                        <li><a href="#!">크루즈·페리</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">기획전</a></h3>
+                    <ul>
+                        <li><a href="#!">키즈</a></li>
+                        <li><a href="#!">해외 골프</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">이벤트</a></h3>
+                    <ul>
+                        <li><a href="#!">숙박 페스타</a></li>
+                        <li><a href="#!">할인 이벤트</a></li>
+                        <li><a href="#!">국내투어·해외특가</a></li>
+                        <li><a href="#!">호텔특가</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3><a href="#!">여행준비</a></h3>
+                    <ul>
+                        <li><a href="#!">여행용품</a></li>
+                        <li><a href="#!">여행자 보험</a></li>
+                        <li><a href="#!">유심·이심</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <header class="mobile_header">
+        <div class="logo">
+            <a href="#!"><img src="./images/logo.svg" alt="Myrealtrip Logo"></a>
+        </div>
+        <div class="header_icon">
+            <div class="search_box">
+                <a href="#!">
+                    <div class="search_icon">
+                        <img src="./images/Search.png" alt="Search Icon">
+                    </div>
+                </a>
+            </div>
+            <div class="bell">
+                <a href="#!"><img src="./images/Bell.png" alt="Bell Icon"></a>
+            </div>
+            <div class="cart">
+                <a href="#!">
+                    <img src="./images/Shopping bag.png" alt="Shopping Bag Icon">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="gnb_outer mobile_gnb">
+        <ul class="gnb">
+            <li><a href="#!">해외여행</a></li>
+            <li><a href="#!">국내여행</a></li>
+            <li><a href="#!">항공</a></li>
+            <li><a href="#!">숙소</a></li>
+            <li><a href="#!">투어·티켓</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="bottom_nav">
+        <button id="menu_btn"><i class="fa-solid fa-bars"></i><span>전체메뉴</span></button>
+        <button><i class="fa-regular fa-heart"></i><span>찜한 상품</span></button>
+        <button><i class="fa-solid fa-house"></i><span>홈</span></button>
+        <button><i class="fa-regular fa-clock"></i><span>최근 본 상품</span></button>
+        <button><i class="fa-regular fa-user"></i><span>마이페이지</span></button>
+    </div>
+
+    <div class="side_menu" id="sideMenu">
+        <div class="menu_header">
+            <button id="close_btn">✕</button>
+        </div>
+        <ul class="menu_list">
+            <li>
+                <button class="accordion">해외여행</button>
+            </li>
+            <li>
+                <button class="accordion">국내여행</button>
+            </li>
+            <li>
+                <button class="accordion">항공</button>
+            </li>
+            <li>
+                <button class="accordion">투어·티켓</button>
+            </li>
+            <li>
+                <button class="accordion">숙소<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">해외숙소</a></li>
+                    <li><a href="#!">국내숙소</a></li>
+                    <li><a href="#!">한인민박</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">교통<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">렌터카</a></li>
+                    <li><a href="#!">유럽열차</a></li>
+                    <li><a href="#!">크루즈·페리</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">기획전<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">키즈</a></li>
+                    <li><a href="#!">해외 골프</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">이벤트<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">숙박 페스타</a></li>
+                    <li><a href="#!">할인 이벤트</a></li>
+                    <li><a href="#!">국내투어·해외특가</a></li>
+                    <li><a href="#!">호텔특가</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">여행준비<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">여행용품</a></li>
+                    <li><a href="#!">여행자 보험</a></li>
+                    <li><a href="#!">이심·유심</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+
+</body>
+
+</html>

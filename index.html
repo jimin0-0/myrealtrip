@@ -1,0 +1,2354 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0, user-scalable=no">
+    <title>Myrealtrip</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+
+    <!-- font -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" />
+    <!-- font_awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+    <!--swiper-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="./js/main.js" defer></script>
+
+
+</head>
+
+<body>
+
+    <header class="desktop_header">
+        <div class="header_top_pc">
+            <a href="#!" class="logo_pc"><img src="./images/logo.svg" alt=""></a>
+
+
+            <div class="search_wrap_pc">
+                <div class="search_input_pc">
+                    <input type="search">
+                    <i class="fa-solid fa-magnifying-glass" id="searchToggleBtn"></i>
+                </div>
+
+                <div class="search_layer_pc" id="search_layer">
+                    <section class="search_keywords">
+                        <p class="search_title">인기 검색어</p>
+                        <div class="search_keywords">
+                            <span>일본</span>
+                            <span>공항버스</span>
+                        </div>
+                    </section>
+
+                    <section class="search_destinations">
+                        <p class="search_title">인기 여행지</p>
+                        <ul class="destination_list">
+                            <li>
+                                <img src="./images/search/best_search01.jpg" alt="도쿄">
+                                <span>도쿄</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search02.jpg" alt="제주도">
+                                <span>제주도</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search03.jpg" alt="홍콩">
+                                <span>홍콩</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search04.jpg" alt="오사카">
+                                <span>오사카</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search05.jpg" alt="치앙마이">
+                                <span>치앙마이</span>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="search_products">
+                        <p class="search_title">인기 검색 상품</p>
+                        <ul class="product_list">
+                            <li>
+                                <span class="rank">1</span>
+                                <img src="./images/search/pro_search01.jpg" alt="유니버셜">
+                                <div class="product_info">
+                                    <p class="product_name">오사카 유니버셜 재팬 입장권</p>
+                                    <p class="price">89,000원~</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="rank">2</span>
+                                <img src="./images/search/pro_search02.jpg" alt="바르셀로나">
+                                <div class="product_info">
+                                    <p class="product_name">바르셀로나 투어 패키지</p>
+                                    <p class="price">130,000원~</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="rank">3</span>
+                                <img src="./images/search/pro_search03.jpg" alt="제주 프리미엄">
+                                <div class="product_info">
+                                    <p class="product_name">제주도 프리미엄 리무진 여행</p>
+                                    <p class="price">39,000원~</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="rank">4</span>
+                                <img src="./images/search/pro_search04.jpg" alt="후쿠오카">
+                                <div class="product_info">
+                                    <p class="product_name">후쿠오카 온천 여행 패키지</p>
+                                    <p class="price">48,000원~</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+
+                </div>
+
+
+            </div>
+
+            <div class="header_icons_pc">
+                <a href="#!"><i class="fa-regular fa-clock"></i><span>최근 본</span></a>
+                <a href="#!"><i class="fa-regular fa-bookmark"></i><span>찜</span></a>
+            </div>
+            <a href="#!" class="login_signup_btn_pc">로그인 및 회원가입</a>
+        </div>
+
+        <nav class="main_nav_pc">
+            <div class="desktop_menu_toggle">
+                <button id="desktop_full_menu_btn">
+                    <i class="fa-solid fa-bars"></i>
+                    <span>전체메뉴</span>
+                </button>
+            </div>
+            <ul class="desktop_nav_list">
+                <li><a href="./subpage/subpage.html">해외여행</a></li>
+                <li><a href="./subpage/subpage.html">국내여행</a></li>
+                <li><a href="./subpage/subpage.html">항공</a></li>
+                <li class="has_desktop_submenu">
+                    <a href="./subpage/subpage.html">숙소</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">해외숙소</a></li>
+                        <li><a href="#!">국내숙소</a></li>
+                        <li><a href="#!">한인민박</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="./subpage/subpage.html">투어·티켓</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">전체</a></li>
+                        <li><a href="#!">액티비티</a></li>
+                        <li><a href="#!">입장권</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="./subpage/subpage.html">교통</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">렌터카</a></li>
+                        <li><a href="#!">유럽열차</a></li>
+                        <li><a href="#!">크루즈·페리</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="./subpage/subpage.html">기획전</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">키즈</a></li>
+                        <li><a href="#!">해외 골프</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="./subpage/subpage.html">이벤트</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">숙박 페스타</a></li>
+                        <li><a href="#!">할인 이벤트</a></li>
+                        <li><a href="#!">국내투어·해외특가</a></li>
+                        <li><a href="#!">호텔특가</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="./subpage/subpage.html">여행준비</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">여행용품</a></li>
+                        <li><a href="#!">여행자 보험</a></li>
+                        <li><a href="#!">유심·이심</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="full_desktop_menu" id="fullDesktopMenu">
+            <div class="menu_grid_container">
+                <div class="menu_section">
+                    <h3>해외여행</h3>
+                    <ul>
+                        <li><a href="#!">도시별</a></li>
+                        <li><a href="#!">테마별</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>국내여행</h3>
+                    <ul>
+                        <li><a href="#!">제주</a></li>
+                        <li><a href="#!">서울</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>항공</h3>
+                    <ul>
+                        <li><a href="#!">해외항공</a></li>
+                        <li><a href="#!">국내항공</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>투어·티켓</h3>
+                    <ul>
+                        <li><a href="#!">전체</a></li>
+                        <li><a href="#!">액티비티</a></li>
+                        <li><a href="#!">입장권</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>숙소</h3>
+                    <ul>
+                        <li><a href="#!">해외숙소</a></li>
+                        <li><a href="#!">국내숙소</a></li>
+                        <li><a href="#!">한인민박</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>교통</h3>
+                    <ul>
+                        <li><a href="#!">렌터카</a></li>
+                        <li><a href="#!">유럽열차</a></li>
+                        <li><a href="#!">크루즈·페리</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>기획전</h3>
+                    <ul>
+                        <li><a href="#!">키즈</a></li>
+                        <li><a href="#!">해외 골프</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>이벤트</h3>
+                    <ul>
+                        <li><a href="#!">숙박 페스타</a></li>
+                        <li><a href="#!">할인 이벤트</a></li>
+                        <li><a href="#!">국내투어·해외특가</a></li>
+                        <li><a href="#!">호텔특가</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>여행준비</h3>
+                    <ul>
+                        <li><a href="#!">여행용품</a></li>
+                        <li><a href="#!">여행자 보험</a></li>
+                        <li><a href="#!">유심·이심</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <header class="mobile_header">
+        <div class="logo">
+            <a href="#!"><img src="./images/logo.svg" alt="Myrealtrip Logo"></a>
+        </div>
+        <div class="header_icon">
+            <div class="search_box">
+                <a href="#!">
+                    <div class="search_icon">
+                        <img src="./images/Search.png" alt="Search Icon">
+                    </div>
+                </a>
+                <div class="mobile_search_layer">
+                    <div class="search_header">
+                        <button class="search_close">✕</button>
+                        <div class="search_input_wrapper">
+                            <input type="text"> <i class="fa-solid fa-magnifying-glass search_icon02"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="search_content">
+                        <p class="search_title">인기 검색어</p>
+                        <div class="search_keywords">
+                            <span>일본</span>
+                            <span>공항버스</span>
+                        </div>
+
+                        <p class="search_title">인기 여행지</p>
+                        <div class="popular_places">
+                            <div>
+                                <img src="./images/search/best_search01.jpg" alt="">
+                                <p>도쿄</p>
+                            </div>
+                            <div>
+                                <img src="./images/search/best_search02.jpg" alt="">
+                                <p>제주도</p>
+                            </div>
+                            <div>
+                                <img src="./images/search/best_search03.jpg" alt="">
+                                <p>홍콩</p>
+                            </div>
+                            <div class="popular_places_tab">
+                                <div>
+                                    <img src="./images/search/best_search04.jpg" alt="">
+                                    <p>오사카</p>
+                                </div>
+                                <div>
+                                    <img src="./images/search/best_search05.jpg" alt="">
+                                    <p>치앙마이</p>
+                                </div>
+                                <div>
+                                    <img src="./images/search/best_search06.jpg" alt="">
+                                    <p>파리</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <p class="search_title">인기 검색 상품</p>
+                        <div class="popular_products">
+
+                            <div class="product_item" data-rank="1">
+                                <img src="./images/search/pro_search01.jpg" alt="">
+                                <div>
+                                    <p>오사카 유니버셜 재팬 입장권</p>
+                                    <span>89,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="2">
+                                <img src="./images/search/pro_search02.jpg" alt="">
+                                <div>
+                                    <p>바르셀로나 투어 패키지</p>
+                                    <span>130,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="3">
+                                <img src="./images/search/pro_search03.jpg" alt="">
+                                <div>
+                                    <p>제주도 프리미엄 리무진 여행</p>
+                                    <span>39,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="4">
+                                <img src="./images/search/pro_search04.jpg" alt="">
+                                <div>
+                                    <p>후쿠오카 온천 여행 패키지</p>
+                                    <span>48,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="5">
+                                <img src="./images/search/pro_search05.jpg" alt="">
+                                <div>
+                                    <p>상하이 야경관람 투어</p>
+                                    <span>64,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="6">
+                                <img src="./images/search/pro_search06.jpg" alt="">
+                                <div>
+                                    <p>파리 에펠탑 우정여행 패키지</p>
+                                    <span>82,000원 ~</span>
+                                </div>
+                            </div>
+
+
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="bell">
+                <a href="#!"><img src="./images/Bell.png" alt="Bell Icon"></a>
+            </div>
+            <div class="cart">
+                <a href="#!">
+                    <img src="./images/Shopping bag.png" alt="Shopping Bag Icon">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="gnb_outer mobile_gnb">
+        <ul class="gnb">
+            <li><a href="./subpage/subpage.html">해외여행</a></li>
+            <li><a href="./subpage/subpage.html">국내여행</a></li>
+            <li><a href="./subpage/subpage.html">항공</a></li>
+            <li><a href="./subpage/subpage.html">숙소</a></li>
+            <li><a href="./subpage/subpage.html">투어·티켓</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="bottom_nav">
+        <button id="menu_btn"><i class="fa-solid fa-bars"></i><span>전체메뉴</span></button>
+        <button><i class="fa-regular fa-heart"></i><span>찜한 상품</span></button>
+        <button><i class="fa-solid fa-house"></i><span>홈</span></button>
+        <button><i class="fa-regular fa-clock"></i><span>최근 본 상품</span></button>
+        <button><i class="fa-regular fa-user"></i><span>마이페이지</span></button>
+    </div>
+
+    <div class="side_menu" id="sideMenu">
+        <div class="menu_header">
+            <button id="close_btn">✕</button>
+        </div>
+        <ul class="menu_list">
+            <li>
+                <button class="accordion">해외여행</button>
+            </li>
+            <li>
+                <button class="accordion">국내여행</button>
+            </li>
+            <li>
+                <button class="accordion">항공</button>
+            </li>
+            <li>
+                <button class="accordion">투어·티켓</button>
+            </li>
+            <li>
+                <button class="accordion">숙소<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">해외숙소</a></li>
+                    <li><a href="#!">국내숙소</a></li>
+                    <li><a href="#!">한인민박</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">교통<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">렌터카</a></li>
+                    <li><a href="#!">유럽열차</a></li>
+                    <li><a href="#!">크루즈·페리</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">기획전<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">키즈</a></li>
+                    <li><a href="#!">해외 골프</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">이벤트<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">숙박 페스타</a></li>
+                    <li><a href="#!">할인 이벤트</a></li>
+                    <li><a href="#!">국내투어·해외특가</a></li>
+                    <li><a href="#!">호텔특가</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">여행준비<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">여행용품</a></li>
+                    <li><a href="#!">여행자 보험</a></li>
+                    <li><a href="#!">이심·유심</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+
+    <div class="visual_main">
+        <picture>
+            <source media="(min-width:769px)" srcset="./images/visualmain/img_769_01.jpg">
+            <source media="(min-width:601px)" srcset="./images/visualmain/img_601_01.jpg">
+            <source media="(min-width:320px)" srcset="./images/visualmain/img_320_01.jpg">
+            <img src="./images/visualmain/source_img01.jpg" alt="">
+        </picture>
+
+        <div class="plan">
+            <div class="plan_title_wrap">
+                <p class="plan_title">여행자님,</p>
+                <p class="plan_title2">어디로 떠나실 예정인가요?</p>
+            </div>
+
+            <section class="tab_box">
+                <input type="radio" name="tab_rad" id="tab_rad01" checked>
+                <input type="radio" name="tab_rad" id="tab_rad02">
+                <div class="tab_list">
+                    <label for="tab_rad01">항공</label>
+                    <label for="tab_rad02">숙소</label>
+                </div>
+
+                <div class="sheet_wrap">
+
+                    <div class="sheet_box">
+
+                        <div class="destination">
+                            <div class="dt_box">
+                                <div class="start">
+                                    <input type="text" placeholder="출발지">
+                                </div>
+                                <div class="start">
+                                    <input type="text" placeholder="도착지" class="finish">
+                                </div>
+                            </div>
+                            <div class="change">
+                                <a href="#!"><i class="fa-solid fa-rotate"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="plan_date">
+                            <p>6월 20일(금) - 6월 22일(일)</p>
+                        </div>
+
+                        <div class="plan_people">
+                            <i class="fa-solid fa-user"></i>
+                            <p>성인 1명, 일반석</p>
+                        </div>
+
+                        <div class="plan_btn">
+                            <a href="#!">검색</a>
+                        </div>
+                    </div>
+
+
+                    <div class="sheet_box hotel_sheet">
+                        <div class="destination">
+                            <div class="dt_box">
+                                <div class="start_ht">
+                                    <input type="text" placeholder="여행지">
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="plan_date">
+                            <p>6월 20일(금) - 6월 22일(일)</p>
+                        </div>
+                        <div class="plan_people">
+                            <i class="fa-solid fa-user"></i>
+                            <p>객실 1개, 성인 1명, 일반석</p>
+                        </div>
+
+                        <div class="plan_btn">
+                            <a href="#!">검색</a>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+
+    </div>
+
+    <!--  -->
+
+
+
+
+    <section class="best_box">
+        <div class="sub_title">
+            <p>인기여행지</p>
+            <a href="#!" class="best_plus">더보기 <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div class="best_wrap">
+
+            <div class="best best_active">
+                <div class="best_img">
+                    <img src="./images/best/best01.jpg" alt="인기여행지1">
+                </div>
+                <div class="best_txt">
+                    <p>도쿄</p>
+                </div>
+                <div class="best_hash">
+                    <p>#디즈니랜드&nbsp; #야경&nbsp; #쇼핑</p>
+                </div>
+            </div>
+
+            <div class="best">
+                <div class="best_img">
+                    <img src="./images/best/best02.jpg" alt="인기여행지1">
+                </div>
+                <div class="best_txt">
+                    <p>오사카</p>
+                </div>
+                <div class="best_hash">
+                    <p>#유니버셜스튜디오&nbsp; #근교투어</p>
+                </div>
+            </div>
+
+            <div class="best">
+                <div class="best_img">
+                    <img src="./images/best/best03.jpg" alt="인기여행지1">
+                </div>
+                <div class="best_txt">
+                    <p>타이베이</p>
+                </div>
+                <div class="best_hash">
+                    <p>#먹방&nbsp; #예스폭지</p>
+                </div>
+            </div>
+
+            <div class="best">
+                <div class="best_img">
+                    <img src="./images/best/best04.jpg" alt="인기여행지1">
+                </div>
+                <div class="best_txt">
+                    <p>치앙마이</p>
+                </div>
+                <div class="best_hash">
+                    <p>#힐링&nbsp; #한달살기</p>
+                </div>
+            </div>
+
+            <div class="best best_pc">
+                <div class="best_img">
+                    <img src="./images/best/best05.jpg" alt="인기여행지1">
+                </div>
+                <div class="best_txt">
+                    <p>상하이</p>
+                </div>
+                <div class="best_hash">
+                    <p>#야경&nbsp; #쇼핑</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="hot_deal_box">
+        <div class="sub_title">
+            <p>핫딜</p>
+        </div>
+        <div class="hot_deal">
+            <div class="hd_top_left">
+                <div class="hot_deal_time">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>6일 18:20:40 남았습니다.</p>
+                </div>
+                <div class="hot_deal_top">
+                    <div class="hd_top_img">
+                        <img src="./images/hotdeal/hotdeal01.jpg" alt="">
+                        <input type="checkbox" id="hd_wish1" class="hd_wish_check">
+                        <label for="hd_wish1" class="hd_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                    </div>
+                    <div class="hd_top_txt">
+                        <div class="hot_deal_time hd_time_pc">
+                            <i class="fa-regular fa-clock"></i>
+                            <p>6일 18:20:40 남았습니다.</p>
+                        </div>
+                        <div class="hd_txt_line">
+                            <span class="hd_pack">[패키지]</span>
+                            <p class="hd_name">다낭 그랜드머큐어 5성 호텔 특가</p>
+                        </div>
+                        <div class="hd_txt_line">
+                            <p class="hd_hash">#유럽풍_테마파크</p>
+                            <p class="hd_hash">#레스토랑_조식제공</p>
+                        </div>
+                        <div class="hd_price_wrap">
+                            <p class="hd_price">249,000</p>
+                            <span class="hd_price_end">원 부터~</span>
+                        </div>
+                    </div>
+                    <div class="hd_name_tag">
+                        <p>마감임박</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="hot_deal_bot">
+
+
+                <div class="hd_bot">
+                    <div class="hd_bot_img">
+                        <img src="./images/hotdeal/hotdeal02.jpg" alt="">
+                        <input type="checkbox" id="hd_wish2" class="hd_wish_check">
+                        <label for="hd_wish2" class="hd_wish_bot">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="hd_bot_txt">
+                        <span class="dday">D-8</span>
+                        <div class="hd_txt_line">
+                            <span class="hd_pack hd_bold">[패키지]</span>
+                            <p class="hd_name hd_bold">푸꾸옥 호핑투어 5/6일</p>
+                        </div>
+                        <div class="hd_price_wrap">
+                            <p class="hd_price hd_bold">599,000</p>
+                            <span class="hd_price_end hd_bold">원 부터~</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hd_bot">
+                    <div class="hd_bot_img">
+                        <img src="./images/hotdeal/hotdeal03.jpg" alt="">
+                        <input type="checkbox" id="hd_wish3" class="hd_wish_check">
+                        <label for="hd_wish3" class="hd_wish_bot">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="hd_bot_txt">
+                        <span class="dday dday2">D-8</span>
+                        <div class="hd_txt_line">
+                            <span class="hd_pack hd_bold">[패키지]</span>
+                            <p class="hd_name hd_bold">스위스 일주 9일</p>
+                        </div>
+                        <div class="hd_price_wrap">
+                            <p class="hd_price hd_bold">4,799,000</p>
+                            <span class="hd_price_end hd_bold">원 부터~</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="hd_bot hd_tablet">
+                    <div class="hd_bot_img">
+                        <img src="./images/hotdeal/hotdeal04.jpg" alt="">
+                        <input type="checkbox" id="hd_wish4" class="hd_wish_check">
+                        <label for="hd_wish4" class="hd_wish_bot">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="hd_bot_txt">
+                        <div class="hd_txt_line hd_bold">
+                            <span class="hd_pack">[패키지]</span>
+                            <p class="hd_name">보홀 히낙다난 투어</p>
+                        </div>
+                        <p class="hd_price">199,000</p>
+                        <span class="hd_price_end">원 부터~</span>
+                    </div>
+                </div>
+
+
+                <div class="hd_bot hd_tablet">
+                    <div class="hd_bot_img">
+                        <img src="./images/hotdeal/hotdeal05.jpg" alt="">
+                        <input type="checkbox" id="hd_wish5" class="hd_wish_check">
+                        <label for="hd_wish5" class="hd_wish_bot">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="hd_bot_txt">
+                        <div class="hd_txt_line">
+                            <span class="hd_pack">[패키지]</span>
+                            <p class="hd_name">다낭 3박 5일 투어</p>
+                        </div>
+                        <p class="hd_price">250,000</p>
+                        <span class="hd_price_end">원 부터~</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hd_btn hd_pc">
+                <a href="#!">전체보기</a>
+            </div>
+
+    </section>
+
+    <section class="trip_intro_box">
+        <div class="sub_title">
+            <p>여행지 소개</p>
+        </div>
+
+        <div class="trip_intro_wrap">
+
+            <div class="trip_intro">
+                <div class="intro_img">
+                    <img src="./images/trip_intro/intro01.jpg" alt="">
+                </div>
+                <div class="intro_txt">
+                    <p class="intro_name">치앙마이로 떠나는<br>다채로운 여행</p>
+                    <p class="intro_content">여유로운 치앙마이에서 힐링 즐기기</p>
+                </div>
+            </div>
+
+            <div class="trip_intro">
+                <div class="intro_img">
+                    <img src="./images/trip_intro/intro02.jpg" alt="">
+                </div>
+                <div class="intro_txt">
+                    <p class="intro_name">가장 여유로운<br>후쿠오카의 소도시</p>
+                    <p class="intro_content">꼭 가봐야 할 삿포로 맥주공장투어</p>
+                </div>
+            </div>
+
+            <div class="trip_intro trip_intro_main">
+                <a href="./subpage/subpage.html">
+                    <div class="intro_img intro_img_main">
+                        <img src="./images/trip_intro/intro03.jpg" alt="">
+                    </div>
+                    <div class="intro_txt intro_txt_main">
+                        <p class="intro_name intro_name_main">시골 감성과 예술을 담은<br>일본 다카마쓰</p>
+                        <p class="intro_content intro_content_main">여유를 함께 누릴 수 있는 섬</p>
+                    </div>
+                </a>
+            </div>
+            <div class="trip_intro">
+                <div class="intro_img">
+                    <img src="./images/trip_intro/intro04.jpg" alt="">
+                </div>
+                <div class="intro_txt">
+                    <p class="intro_name">여름빛 물든<br>국내 여행</p>
+                    <p class="intro_content">계절을 물들일 국내 패키지 여행 모음</p>
+                </div>
+            </div>
+
+            <div class="trip_intro  intro_tablet">
+                <div class="intro_img">
+                    <img src="./images/trip_intro/intro05.jpg" alt="">
+                </div>
+                <div class="intro_txt">
+                    <p class="intro_name">언제가도 특별한<br>태국 여행</p>
+                    <p class="intro_content">패키지부터 자유여행까지 내마음대로</p>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <section class="live_box">
+        <div class="sub_title">
+            <p>라이브</p>
+        </div>
+
+        <div class="live_wrap">
+
+            <div class="live">
+                <div class="live_img live_img_black">
+                    <img src="./images/live/live_01.jpg" alt="">
+
+                </div>
+                <div class="live_txt">
+                    <p>[관광+자유] 오사카 3일, 최저가 보장 라이브</p>
+                </div>
+                <div class="live_tag">
+                    <p>방송 예정</p>
+                </div>
+                <div class="live_schedule">
+                    <p>6월 19일(목)</p>
+                    <p>11:00</p>
+                </div>
+                <div class="live_btn">
+                    <i class="fa-regular fa-bell"></i>
+                    <p>알림 신청</p>
+                </div>
+            </div>
+
+            <div class="live live_tab live_pc">
+                <div class="live_img live_img_black">
+                    <img src="./images/live/live_02.jpg" alt="">
+                </div>
+                <div class="live_txt">
+                    <p>항공 단독 특가, 진에어 빅세일</p>
+                </div>
+                <div class="live_tag">
+                    <p>방송 예정</p>
+                </div>
+                <div class="live_schedule">
+                    <p>6월 20일(금)</p>
+                    <p>12:00</p>
+                </div>
+                <div class="live_btn">
+                    <i class="fa-regular fa-bell"></i>
+                    <p>알림 신청</p>
+                </div>
+            </div>
+
+            <div class="live live_pc">
+                <div class="live_img">
+                    <img src="./images/live/live_03.jpg" alt="">
+                    <div class="live_time">
+                        <i class="fa-regular fa-clock"></i> 37:22
+                    </div>
+                    <div class="live_stat">
+                        <span><i class="fa-regular fa-heart"></i> 1.2K</span>
+                        <span><i class="fa-regular fa-eye"></i> 3.6K</span>
+                    </div>
+                </div>
+                <div class="live_txt">
+                    <p>[에어텔] 괌 3/4/5일 특가</p>
+                </div>
+            </div>
+
+            <div class="live live_pc">
+                <div class="live_img">
+                    <img src="./images/live/live_04.jpg" alt="">
+                    <div class="live_time">
+                        <i class="fa-regular fa-clock"></i> 37:22
+                    </div>
+                    <div class="live_stat">
+                        <span><i class="fa-regular fa-heart"></i> 1.2K</span>
+                        <span><i class="fa-regular fa-eye"></i> 3.6K</span>
+                    </div>
+                </div>
+                <div class="live_txt">
+                    <p>서귀포 해비치호텔 & 리조트 세일</p>
+                </div>
+            </div>
+
+            <div class="live live_pc">
+                <div class="live_img">
+                    <img src="./images/live/live_05.jpg" alt="">
+                    <div class="live_time">
+                        <i class="fa-regular fa-clock"></i> 37:22
+                    </div>
+                    <div class="live_stat">
+                        <span><i class="fa-regular fa-heart"></i> 1.2K</span>
+                        <span><i class="fa-regular fa-eye"></i> 3.6K</span>
+                    </div>
+                </div>
+                <div class="live_txt">
+                    <p>소도시 다카마쓰 유람선 투어</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="live_all_btn">
+            <a href="#!">전체보기</a>
+        </div>
+
+    </section>
+
+
+
+    <div class="banner_wrap">
+        <img src="./images/banner/banner01_1.jpg" class="banner_img img1" alt="">
+        <img src="./images/banner/banner01_2.jpg" class="banner_img img2" alt="">
+    </div>
+
+    <div class="banner_wrap pc_banner">
+        <img src="./images/banner/banner1_1.jpg" class="banner_img img1" alt="">
+        <img src="./images/banner/banner1_2.jpg" class="banner_img img2" alt="">
+    </div>
+
+
+    <section class="mbti_box">
+        <div class="sub_title">
+            <p>MBTI 여행지 추천</p>
+        </div>
+
+        <div class="mbti_all">
+            <div class="mbti_tab_list">
+                <div class="mbti_tab_btn mbti_active" data_tab="tab01">외향적인 E vs 내성적인 I</div>
+                <div class="mbti_tab_btn" data_tab="tab02">상상하는 N vs 현실적인 S</div>
+                <div class="mbti_tab_btn" data_tab="tab03">감성적인 F vs 이성적인 T</div>
+                <div class="mbti_tab_btn" data_tab="tab04">즉흥적인 P vs 계획적인 J</div>
+            </div>
+
+            <div class="mbti_wrap">
+
+                <div class="mbti_tab_content" data_tab_content="tab01">
+                    <div class="mbti_card">
+                        <div class="mbti_img mb_pc">
+                            <img src="./images/mbti/mbti_e.jpg" alt="">
+                        </div>
+                        <div class="mbti_content mb_pc2">
+                            <div class="mbti_tag">
+                                <p>E 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>서퍼들의 천국 중문색달해변에서 서핑 강습, 렌탈 ! 서퍼스제주</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">20,000</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_i.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>I 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[ K-프라이빗 투어 ] 대자연과 함께 하는 하코네 힐링투어</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">20,000</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_e_02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>E 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>특별한 파타야 오프로드 ATV & 버기 액티비티</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">33,800</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_i_02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>I 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[프라이빗 단독] 시드니 블루마운틴 선셋 + 별보기 투어</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">93,930</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="mbti_tab_content" data_tab_content="tab02" style="display:none">
+                    <div class="mbti_card">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_n.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>N 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>파리 오르세 미술관 우선 입장권 (목요일 저녁 할인)</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">18,600</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_s.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>S 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[방콕 No.1 인기 쿠킹 스쿨] 실롬 타이 쿠킹 클래스</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">44,700</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_n02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>N 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>바르셀로나 키즈 아트 클래스 / 피카소 미로 그림 그리기 (+바르셀로나 뷰)</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">79,350</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_s_02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>S 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>향수 만들기 클래스 & 프라고나드 향수 박물관 가이드 투어</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">49,600</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mbti_tab_content" data_tab_content="tab03" style="display:none">
+                    <div class="mbti_card">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_f.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>F 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[메멘토투어]고딕 뮤지컬 야경 워킹투어ㅣ감성 심야라디오</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">29,500</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_t.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>T 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>베를린 필수 코스! 역사적 명소를 따라 꼭 알아야 할 도시 이야기</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">79,000</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_f_02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>F 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[괌 별빛투어] 전문 감성 스냅작가의 괌 별빛투어 (괌켈리네 HOT 신상)</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">57,500</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_t_02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>T 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[다낭] 커피 메이킹 클래스(코코넛커피,소금커피) + 풍등만들기 (로컬조인투어,영어쉐프)</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">44,900</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mbti_tab_content" data_tab_content="tab04" style="display:none">
+                    <div class="mbti_card">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_p.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>P 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>네덜란드 암스테르담 '붐 시카고' 즉흥 영어 코미디 쇼 티켓</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">36,000</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_j.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>J 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[싱가포르 계획된 도시의 비밀] 도시계획부터 문화유산까지 </p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">19,000</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_p_02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>P 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>[대형버스] 삿포로 비에이 1일 버스투어 북해도 홋카이도 자유여행 유투어버스 </p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">59,900</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mbti_card mbti_mb">
+                        <div class="mbti_img">
+                            <img src="./images/mbti/mbti_j_02.jpg" alt="">
+                        </div>
+                        <div class="mbti_content">
+                            <div class="mbti_tag">
+                                <p>J 추천</p>
+                            </div>
+                            <div class="mbti_txt">
+                                <p>하루에 두 도시를 둘러보는 프랑크푸르트와 하이델베르크 투어</p>
+                            </div>
+                            <div class="mbti_price">
+                                <p class="mbti_price01">134,900</p>
+                                <p class="mbti_price02">원</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="album">
+        <div class="sub_title">
+            <p>나의 추억앨범</p>
+        </div>
+
+        <div class="swiper-container mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_01.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">430wj** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">아름다운 해변에서 브이 😀</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_02.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">kdsfo** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">치앙마이 사파리 투어 !</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_03.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">another** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">드디어 바티칸 박물관 😋</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide_tab">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_04.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">user** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">호그와트로 출발~!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide_tab">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_05.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">traveler** 님</p>
+                            <p class="user_comment">뜻깊은 여행입니다.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide_pc">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_06.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">happy** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">오로라 버킷리스트 달성 !</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide_pc">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_07.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">happy** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">낯선 땅에서 만난 처음 보는 새</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="swiper-container album_pc_swiper" style="display:none;">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_01.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">430wj** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">아름다운 해변에서 브이 😀</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_02.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">kdsfo** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">치앙마이 사파리 투어 !</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_03.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">another** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">드디어 바티칸 박물관 😋</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_04.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">user** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">호그와트로 출발~!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_05.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">traveler** 님</p>
+                            <p class="user_comment">뜻깊은 여행입니다.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_02.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">kdsfo** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">치앙마이 사파리 투어 !</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide_image_wrapper">
+                        <img src="./images/album/album_06.jpg" alt="">
+                    </div>
+                    <div class="text_box">
+                        <div class="icons">
+                            <span class="icon heart"><i class="fa-solid fa-heart"></i></span>
+                            <span class="icon comment"><i class="fa-solid fa-comment"></i></span>
+                        </div>
+                        <div class="user_info">
+                            <p class="user_id">happy** 님이 게시한 사진입니다.</p>
+                            <p class="user_comment">오로라 버킷리스트 달성 !</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="swiper-button-prev pc-prev"></div>
+            <div class="swiper-button-next pc-next"></div>
+        </div>
+
+        <div class="album_btn">
+            <a href="#!">
+                <p>나의 추억 공유하기</p>
+            </a>
+        </div>
+
+    </section>
+
+    <section class="theme_box">
+        <div class="sub_title">
+            <p>테마여행</p>
+        </div>
+        <p class="theme_title">중세 <strong>파리</strong>의 보물, 시테섬과 노트르담 대성당 역사 탐험</p>
+        <div class="theme_wrap">
+            <div class="theme_video">
+                <video src="./images/theme/paris.webm" controls autoplay vldeo loop></video>
+            </div>
+
+
+            <div class="theme_right">
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish1" class="th_wish_check">
+                        <label for="th_wish1" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london01.jpeg" alt="">
+                        <img src="./images/theme/parie_1.jpg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">[파리시내]오전 JS워킹투어 노트르담&시테섬, 바스티유&마레 워킹투어(파리투어)</p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">19,000</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">4.8(134)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish2" class="th_wish_check">
+                        <label for="th_wish2" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london01.jpeg" alt="">
+                        <img src="./images/theme/parie_4.jpg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">[로얄지성] 작가와 떠나는 파리 숨은길 찾기 <1> 시테섬 생루이섬 투어 (프랑스/워킹)</p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">86,690</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">5.0(24)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish3" class="th_wish_check">
+                        <label for="th_wish3" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london01.jpeg" alt="">
+                        <img src="./images/theme/parie_2.jpg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">시테섬 & 생트 샤펠 가이드 투어 & 크루즈 (파리)</p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">116,000</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">5.0(14)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish4" class="th_wish_check">
+                        <label for="th_wish4" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london01.jpeg" alt="">
+                        <img src="./images/theme/parie_3.jpg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">[파리/오전] 센강따라 파리산책, 오페라/노트르담/퐁네프 (어바웃유럽) "창립 10주년"</p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">15,000</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">4.9(30)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <p class="theme_title">클래식과 모던이 공존하는 <strong>런던</strong> 예술 여행</p>
+        <div class="theme_wrap tw_2">
+            <div class="theme_video">
+                <video src="./images/theme/london.webm" controls width="370px" autoplay vldeo loop></video>
+            </div>
+
+
+            <div class="theme_right">
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish5" class="th_wish_check">
+                        <label for="th_wish5" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london01.jpeg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">[런던]내셔널갤러리 | 전문 도슨트와 제대로 읽는 예술 기행</p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">29,000</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">4.8(632)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish6" class="th_wish_check">
+                        <label for="th_wish6" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london02jpg.jpg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">런던 야경투어, 맥주 한잔과 유람선까지</p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">45,000</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">4.8(1,996)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish7" class="th_wish_check">
+                        <label for="th_wish7" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london03jpg.jpg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">[SnV 코츠월드+옥스포드 투어] 여유로운 런던근교 여행! </p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">119,000</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">4.8(312)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theme">
+                    <div class="them_img">
+                        <input type="checkbox" id="th_wish8" class="th_wish_check">
+                        <label for="th_wish8" class="th_wish">
+                            <img src="./images/bookmark60.png" alt="">
+                        </label>
+                        <img src="./images/theme/london04.jpeg" alt="">
+                    </div>
+                    <div class="theme_txt">
+                        <p class="theme_name">[8시간 30분] 단독 시내투어 런던의 명물 빨간색 이층버스+크루즈 투어</p>
+                        <div class="theme_price_wrap">
+                            <span class="theme_price1">208,000</span>원
+                        </div>
+                        <div class="theme_review_box">
+                            <i class="fa-solid fa-star theme_star"></i>
+                            <p class="theme_review">4.9(86)</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+
+    <div class="banner_wrap">
+        <img src="./images/banner/banner01_1.jpg" class="banner_img img1" alt="">
+        <img src="./images/banner/banner01_2.jpg" class="banner_img img2" alt="">
+    </div>
+
+    <div class="banner_wrap pc_banner">
+        <img src="./images/banner/banner1_3.jpg" class="banner_img img1" alt="">
+        <img src="./images/banner/banner1_4.jpg" class="banner_img img2" alt="">
+    </div>
+
+
+
+
+
+    <section class="trip_deal">
+        <div class="sub_title">
+            <p>최저가 여행</p>
+        </div>
+
+        <div class="trip_flex_wrap">
+            <div class="abroad_wrap">
+                <p class="abroad_title">#해외</p>
+                <div class="abroad_box">
+                    <input type="radio" name="abroad_tab" id="abroad_tab01" checked>
+                    <input type="radio" name="abroad_tab" id="abroad_tab02">
+                    <input type="radio" name="abroad_tab" id="abroad_tab03">
+                    <input type="radio" name="abroad_tab" id="abroad_tab04">
+                    <input type="radio" name="abroad_tab" id="abroad_tab05">
+
+                    <div class="abroad_tab_list">
+                        <label for="abroad_tab01">오사카</label>
+                        <label for="abroad_tab02">다낭</label>
+                        <label for="abroad_tab03">타이베이</label>
+                        <label for="abroad_tab04">나트랑</label>
+                        <label for="abroad_tab05">방콕</label>
+                    </div>
+
+
+                    <div class="abroad abroad01">
+                        <div class="abroad_notice">
+                            <i class="fa-regular fa-calendar"></i>
+                            <div class="ab_notice_txt">
+                                <p class="ab_txt01">오사카 항공권은</p>
+                                <span class="ab_txt02">7월</span>
+                                <p class="ab_txt03">이 가장 저렴해요 !</p>
+                            </div>
+                        </div>
+                        <div class="abroad_graph">
+                            <div class="ab_top">
+                                <div class="ab_left">
+                                    <p>60만원</p>
+                                    <p>45만원</p>
+                                    <p>30만원</p>
+                                    <p>15만원</p>
+                                    <p>0원</p>
+                                </div>
+                                <div class="ab_right">
+                                    <span style="height: 80px;"></span>
+                                    <span style="height: 60px; background-color: #4991CE;"></span>
+                                    <span style="height: 65px;"></span>
+                                    <span style="height: 85px;"></span>
+                                    <span style="height: 90px;"></span>
+                                    <span style="height: 85px;"></span>
+                                    <span style="height: 75px;"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ab_bot">
+                            <p>6월</p>
+                            <p>7월</p>
+                            <p>8월</p>
+                            <p>9월</p>
+                            <p>10월</p>
+                            <p>11월</p>
+                            <p>12월</p>
+                        </div>
+                    </div>
+
+                    <div class="abroad abroad02">
+                        <div class="abroad_notice">
+                            <i class="fa-regular fa-calendar"></i>
+                            <div class="ab_notice_txt">
+                                <p class="ab_txt01">다낭 항공권은</p>
+                                <span class="ab_txt02">8월</span>
+                                <p class="ab_txt03">이 가장 저렴해요 !</p>
+                            </div>
+                        </div>
+                        <div class="abroad_graph">
+                            <div class="ab_top">
+                                <div class="ab_left">
+                                    <p>60만원</p>
+                                    <p>45만원</p>
+                                    <p>30만원</p>
+                                    <p>15만원</p>
+                                    <p>0원</p>
+                                </div>
+                                <div class="ab_right">
+                                    <span style="height: 90px;"></span>
+                                    <span style="height: 80px;"></span>
+                                    <span style="height: 60px; background-color: #4991CE;"></span>
+                                    <span style="height: 85px;"></span>
+                                    <span style="height: 80px;"></span>
+                                    <span style="height: 65px;"></span>
+                                    <span style="height: 70px;"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ab_bot">
+                            <p>6월</p>
+                            <p>7월</p>
+                            <p>8월</p>
+                            <p>9월</p>
+                            <p>10월</p>
+                            <p>11월</p>
+                            <p>12월</p>
+                        </div>
+                    </div>
+
+                    <div class="abroad abroad03">
+                        <div class="abroad_notice">
+                            <i class="fa-regular fa-calendar"></i>
+                            <div class="ab_notice_txt">
+                                <p class="ab_txt01">타이베이 항공권은</p>
+                                <span class="ab_txt02">6월</span>
+                                <p class="ab_txt03">이 가장 저렴해요 !</p>
+                            </div>
+                        </div>
+                        <div class="abroad_graph">
+                            <div class="ab_top">
+                                <div class="ab_left">
+                                    <p>60만원</p>
+                                    <p>45만원</p>
+                                    <p>30만원</p>
+                                    <p>15만원</p>
+                                    <p>0원</p>
+                                </div>
+                                <div class="ab_right">
+                                    <span style="height: 90px; background-color: #4991CE;"></span>
+                                    <span style="height: 100px;"></span>
+                                    <span style="height: 105px;"></span>
+                                    <span style="height: 110px;"></span>
+                                    <span style="height: 130px;"></span>
+                                    <span style="height: 115px;"></span>
+                                    <span style="height: 105px;"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ab_bot">
+                            <p>6월</p>
+                            <p>7월</p>
+                            <p>8월</p>
+                            <p>9월</p>
+                            <p>10월</p>
+                            <p>11월</p>
+                            <p>12월</p>
+                        </div>
+                    </div>
+
+                    <div class="abroad abroad04">
+                        <div class="abroad_notice">
+                            <i class="fa-regular fa-calendar"></i>
+                            <div class="ab_notice_txt">
+                                <p class="ab_txt01">나트랑 항공권은</p>
+                                <span class="ab_txt02">8월</span>
+                                <p class="ab_txt03">이 가장 저렴해요 !</p>
+                            </div>
+                        </div>
+                        <div class="abroad_graph">
+                            <div class="ab_top">
+                                <div class="ab_left">
+                                    <p>60만원</p>
+                                    <p>45만원</p>
+                                    <p>30만원</p>
+                                    <p>15만원</p>
+                                    <p>0원</p>
+                                </div>
+                                <div class="ab_right">
+                                    <span style="height: 110px;"></span>
+                                    <span style="height: 115px;"></span>
+                                    <span style="height: 100px; background-color: #4991CE;"></span>
+                                    <span style="height: 110px;"></span>
+                                    <span style="height: 115px;"></span>
+                                    <span style="height: 105px;"></span>
+                                    <span style="height: 115px;"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ab_bot">
+                            <p>6월</p>
+                            <p>7월</p>
+                            <p>8월</p>
+                            <p>9월</p>
+                            <p>10월</p>
+                            <p>11월</p>
+                            <p>12월</p>
+                        </div>
+                    </div>
+
+                    <div class="abroad abroad05">
+                        <div class="abroad_notice">
+                            <i class="fa-regular fa-calendar"></i>
+                            <div class="ab_notice_txt">
+                                <p class="ab_txt01">방콕 항공권은</p>
+                                <span class="ab_txt02">6월</span>
+                                <p class="ab_txt03">이 가장 저렴해요 !</p>
+                            </div>
+                        </div>
+                        <div class="abroad_graph">
+                            <div class="ab_top">
+                                <div class="ab_left">
+                                    <p>60만원</p>
+                                    <p>45만원</p>
+                                    <p>30만원</p>
+                                    <p>15만원</p>
+                                    <p>0원</p>
+                                </div>
+                                <div class="ab_right">
+                                    <span style="height: 90px; background-color: #4991CE;"></span>
+                                    <span style="height: 100px;"></span>
+                                    <span style="height: 95px;"></span>
+                                    <span style="height: 105px;"></span>
+                                    <span style="height: 115px;"></span>
+                                    <span style="height: 110px;"></span>
+                                    <span style="height: 100px;"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ab_bot">
+                            <p>6월</p>
+                            <p>7월</p>
+                            <p>8월</p>
+                            <p>9월</p>
+                            <p>10월</p>
+                            <p>11월</p>
+                            <p>12월</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="korea_wrap_all">
+                <p class="korea_title">#국내</p>
+                <div class="korea_box">
+                    <input type="radio" name="korea_tab" id="korea_tab01" checked>
+                    <input type="radio" name="korea_tab" id="korea_tab02">
+                    <div class="korea_tab_list">
+                        <label for="korea_tab01">제주도</label>
+                        <label for="korea_tab02">서울</label>
+                    </div>
+
+                    <div class="korea_wrap korea01">
+
+                        <div class="korea">
+                            <div class="tway_logo">
+                                <img src="./images/tway.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">김해 - 제주</p>
+                                <p class="korea_date">7.1(화) · 편도</p>
+                                <p class="korea_price">17,300원 ~</p>
+                            </div>
+                        </div>
+
+                        <div class="korea kr02">
+                            <div class="jin_logo">
+                                <img src="./images/jin_logo/jinair.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">청주 - 제주</p>
+                                <p class="korea_date">7.3(목) · 편도</p>
+                                <p class="korea_price">16,700원 ~</p>
+                            </div>
+                        </div>
+
+                        <hr class="line">
+
+                        <div class="korea kr_tab">
+                            <div class="tway_logo">
+                                <img src="./images/tway.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">김해 - 제주</p>
+                                <p class="korea_date">7.1(화) · 편도</p>
+                                <p class="korea_price">17,300원 ~</p>
+                            </div>
+                        </div>
+
+                        <div class="korea kr02 kr_tab">
+                            <div class="jin_logo">
+                                <img src="./images/jin_logo/jinair.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">청주 - 제주</p>
+                                <p class="korea_date">7.3(목) · 편도</p>
+                                <p class="korea_price">16,700원 ~</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <div class="korea_wrap korea02">
+
+                        <div class="korea">
+                            <div class="tway_logo">
+                                <img src="./images/tway.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">김해 - 서울</p>
+                                <p class="korea_date">7.1(화) · 편도</p>
+                                <p class="korea_price">15,300원 ~</p>
+                            </div>
+                        </div>
+
+                        <div class="korea kr02">
+                            <div class="jin_logo">
+                                <img src="./images/jin_logo/jinair.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">울산 - 서울</p>
+                                <p class="korea_date">7.3(목) · 편도</p>
+                                <p class="korea_price">22,300원 ~</p>
+                            </div>
+                        </div>
+                        <hr class="line">
+                        <div class="korea kr_tab">
+                            <div class="tway_logo">
+                                <img src="./images/tway.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">김해 - 서울</p>
+                                <p class="korea_date">7.1(화) · 편도</p>
+                                <p class="korea_price">15,300원 ~</p>
+                            </div>
+                        </div>
+
+                        <div class="korea kr02 kr_tab">
+                            <div class="jin_logo">
+                                <img src="./images/jin_logo/jinair.png" alt="">
+                            </div>
+                            <div class="korea_txt">
+                                <p class="korea_area">울산 - 서울</p>
+                                <p class="korea_date">7.3(목) · 편도</p>
+                                <p class="korea_price">22,300원 ~</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <section class="review_box review_box_mobile">
+        <div class="sub_title">
+            <p>100% 고객 실제 리뷰</p>
+        </div>
+        <div class="rv_sub_txt">
+            <p>낯선 곳에서 만난 특별한 순간들</p>
+            <p>생생한 리뷰로 느껴보세요</p>
+        </div>
+
+        <div class="swiper review_swiper">
+            <div class="swiper-wrapper review_wrap">
+
+                <div class="swiper-slide review">
+                    <div class="rv_img">
+                        <img src="./images/review/review01.jpg" alt="">
+                    </div>
+                    <div class="rv_txt">
+                        <p>오사카 3박 4일 투어</p>
+                        <p>올해 첫 가족여행으로 다녀온 오사카는 3박 4일</p>
+                        <p> 부족할정도로 할거 많고 볼 것도 많은 곳이었습니다!</p>
+                    </div>
+                    <div class="rv_hash">
+                        <p>#여행</p>
+                        <p>#오사카</p>
+                        <p>#먹방</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide review">
+                    <div class="rv_img">
+                        <img src="./images/review/review02.jpg" alt="">
+                    </div>
+                    <div class="rv_txt">
+                        <p>나트랑 자유여행 4박 5일</p>
+                        <p>드디어! 나트랑 다녀왔습니다아아!! 나트랑에서 들었던</p>
+                        <p>경비, 일정, 가볼 만한 곳들을 정리하여 모두 공유하겠습니다 ~</p>
+                    </div>
+                    <div class="rv_hash">
+                        <p>#여행</p>
+                        <p>#나트랑</p>
+                        <p>#렌터카</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide review">
+                    <div class="rv_img">
+                        <img src="./images/review/review03.jfif" alt="">
+                    </div>
+                    <div class="rv_txt">
+                        <p>무이네 사막 선셋 지프투어</p>
+                        <p>한국인이 가장 사랑하는 베트남 지역하면 요즘에는</p>
+                        <p>나트랑인 것 같기도합니다. 관심을 가질만한 나라가 맞네요</p>
+                    </div>
+                    <div class="rv_hash">
+                        <p>#여행</p>
+                        <p>#사막</p>
+                        <p>#오프로드</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide review">
+                    <div class="rv_img">
+                        <img src="./images/review/review04.jpg" alt="">
+                    </div>
+                    <div class="rv_txt">
+                        <p>파리 인생샷 보장!</p>
+                        <p>파리에서 꿈같은 하루! 직접 다녀온 몽생미셸 야경투어는</p>
+                        <p>평생 잊지 못할 추억이 될 것 같아서 모두에게 알리고 싶습니다 ㅎㅎ</p>
+                    </div>
+                    <div class="rv_hash">
+                        <p>#여행</p>
+                        <p>#파리</p>
+                        <p>#인생샷</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-button-prev rv_prev"></div>
+            <div class="swiper-button-next rv_next"></div>
+            <div class="swiper-pagination rv_pagination"></div>
+        </div>
+    </section>
+
+    <section class="review_box review_box_pc">
+        <div class="sub_title">
+            <p>100% 고객 실제 리뷰</p>
+        </div>
+        <div class="rv_sub_txt">
+            <p>낯선 곳에서 만난 특별한 순간들</p>
+            <p>생생한 리뷰로 느껴보세요</p>
+        </div>
+
+        <div class="review_inner">
+
+            <div class="scroll_wrap">
+                <div class="review_pc_wrap">
+                    <div class="review_item_pc">
+                        <div class="rv_img">
+                            <img src="./images/review/review01.jpg" alt="">
+                        </div>
+                        <div class="rv_txt">
+                            <p>오사카 3박 4일 투어</p>
+                            <p>올해 첫 가족여행으로 다녀온 오사카는 3박 4일</p>
+                            <p> 부족할정도로 할거 많고 볼 것도 많은 곳이었습니다</p>
+                        </div>
+                        <div class="rv_hash">
+                            <p>#여행</p>
+                            <p> #오사카</p>
+                            <p> #먹방</p>
+                        </div>
+                    </div>
+
+                    <div class="review_item_pc">
+                        <div class="rv_img">
+                            <img src="./images/review/review02.jpg" alt="">
+                        </div>
+                        <div class="rv_txt">
+                            <p>나트랑 자유여행 4박 5일</p>
+                            <p>드디어! 나트랑 다녀왔습니다아아!! 나트랑에서</p>
+                            <p>들었던 경비, 일정, 가볼 만한 곳들을 정리하여 모두</p>
+                        </div>
+                        <div class="rv_hash">
+                            <p>#여행</p>
+                            <p> #나트랑</p>
+                            <p> #렌터카</p>
+                        </div>
+                    </div>
+
+                    <div class="review_item_pc">
+                        <div class="rv_img">
+                            <img src="./images/review/review03.jfif" alt="">
+                        </div>
+                        <div class="rv_txt">
+                            <p>무이네 사막 선셋 지프투어</p>
+                            <p>한국인이 가장 사랑하는 베트남 지역하면 요즘</p>
+                            <p>에는 나트랑인 것 같기도합니다. 관심을 가질만한 나라</p>
+                        </div>
+                        <div class="rv_hash">
+                            <p>#여행</p>
+                            <p> #사막</p>
+                            <p> #오프로드</p>
+                        </div>
+                    </div>
+
+                    <div class="review_item_pc">
+                        <div class="rv_img">
+                            <img src="./images/review/review04.jpg" alt="">
+                        </div>
+                        <div class="rv_txt">
+                            <p>파리 인생샷 보장!</p>
+                            <p>파리에서 꿈같은 하루! 직접 다녀온 몽생미셸 야경</p>
+                            <p>투어는 평생 잊지 못할 추억이 될 것 같아서 모두에게</p>
+                        </div>
+                        <div class="rv_hash">
+                            <p>#여행</p>
+                            <p> #파리</p>
+                            <p> #인생샷</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="notice_area">
+            <strong class="notice_title">공지사항</strong>
+
+            <div class="notice_slider">
+                <ul class="notice_items">
+                    <li>항공권 취소/변경 및 접수시간 변경</li>
+                    <li>여행자 보험 관련 유의사항 안내</li>
+                    <li>시스템 점검 안내 (7/3 00:00~04:00)</li>
+                    <li>고객센터 전화 상담 일시 중단</li>
+                </ul>
+            </div>
+
+            <div class="notice_controls">
+                <button class="notice_btn prev" aria-label="이전">
+                    <button class="notice_btn prev" aria-label="이전"><</button>
+                            <button class="notice_btn toggle" aria-label="재생/멈춤">▶</button>
+                            <button class="notice_btn next" aria-label="다음">></button>
+                            <button class="notice_btn more" aria-label="더보기">+</button>
+            </div>
+        </div>
+        <div class="footer_top">
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>고객지원실 운영안내</summary>
+                    <p>채팅상담 | 연중무휴 24시간</p>
+                    <p>유선상담 | 연중무휴 09:00~18:00 📞 1670-8208</p>
+                </details>
+
+                <div class="pc_only">
+                    <h4>고객지원실 운영안내</h4>
+                    <p>채팅상담 연중무휴 24시간</p>
+                    <p>유선상담 연중무휴 09:00~18:00</p>
+                    <p>유선상담 <strong>1670-8208</strong></p>
+                    <button class="inquiry_btn">문의하기</button>
+                </div>
+            </div>
+
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>소개</summary>
+                    <p>회사소개</p>
+                    <p>채용</p>
+                    <p>공고</p>
+                </details>
+                <div class="pc_only">
+                    <h4>소개</h4>
+                    <ul>
+                        <li><a href="#">회사소개</a></li>
+                        <li><a href="#">채용</a></li>
+                        <li><a href="#">공고</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>파트너</summary>
+                    <p>파트너 홈</p>
+                    <p>제휴 문의</p>
+                    <p>광고 문의</p>
+                </details>
+                <div class="pc_only">
+                    <h4>파트너</h4>
+                    <ul>
+                        <li><a href="#">파트너 홈</a></li>
+                        <li><a href="#">제휴 문의</a></li>
+                        <li><a href="#">광고 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>지원</summary>
+                    <p>공지사항 / FAQ</p>
+                    <p>최저가 보장제</p>
+                </details>
+                <div class="pc_only">
+                    <h4>지원</h4>
+                    <ul>
+                        <li><a href="#">공지사항/FAQ</a></li>
+                        <li><a href="#">최저가 보장제</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer_bottom">
+            <div class="footer_links">
+                <a href="#">이용약관</a>
+                <a href="#">개인정보처리방침</a>
+                <a href="#">취소 및 환불정책</a>
+            </div>
+            <div class="footer_links02">
+                <a href="#!">회사소개</a>
+                <a href="#!">보상책임</a>
+            </div>
+            <div class="footer_social">
+                <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://apps.apple.com/kr/charts/iphone"><i class="fa-brands fa-apple"></i></a>
+                <a href="https://play.google.com/store/games?device=windows&pli=1"><i
+                        class="fa-brands fa-google-play"></i></a>
+                <select>
+                    <option>한국어</option>
+                    <option>English</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="footer_last">
+            <p>상호명 (주)마이리얼트립 | 대표 이동건 | 개인정보보호책임자 김형석 | 사업자등록번호 209-81-55339 사업자정보확인 | 통신판매업신고번호 2019-서울서초-0260 |
+                관광사업등록번호 : 제2019-3호
+                주소 서울특별시 서초구 강남대로 311, 18층 1729호(서초동, 한화생명보험빌딩) | 이메일 help@myrealtrip.com | 마케팅 문의
+                marketing@myrealtrip.com
+                제휴 문의 partnership@myrealtrip.com | 호스팅 서비스 제공자 : (주)마이리얼트립<br>
+
+                자사는 서울특별시관광협회 공제영업보증보험에 가입되어 있습니다. 영업보증보험: 1.5억원 / 기획여행보증: 2억원
+                마이리얼트립은 통신판매중개자이며 통신판매의 당사자가 아닙니다. 따라서 상품·거래정보 및 거래에 대하여 책임을 지지않습니다.
+                부득이한 사정에 의해 확정된 여행일정이 변경되는 경우 여행자의 사전 동의를 받습니다.<br>
+
+                (주)마이리얼트립이 소유, 운영, 관리하는 웹사이트 및 앱 내의 상품, 판매자 정보, 이벤트 정보, 디자인, UI 등을 포함한 일체의 콘텐츠에 대한 무단 복제, 배포, 전송, 스크래핑
+                등의 행위는 저작권법 등 관련 법령에 의하여 엄격히 금지됩니다.
+
+            </p>
+        </div>
+
+    </footer>
+
+
+
+
+
+
+</body>
+
+</html>

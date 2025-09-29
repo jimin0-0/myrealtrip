@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0, user-scalable=no">
+    <title>Myrealtrip</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/subpage.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+
+    <!-- font -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" />
+    <!-- font_awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+
+
+    <script src="./js/subpage.js" defer></script>
+
+</head>
+
+<body>
+    <header class="desktop_header">
+        <div class="header_top_pc">
+            <a href="../index.html" class="logo_pc"><img src="./images/logo.svg" alt=""></a>
+
+
+            <div class="search_wrap_pc">
+                <div class="search_input_pc">
+                    <input type="search">
+                    <i class="fa-solid fa-magnifying-glass" id="searchToggleBtn"></i>
+                </div>
+
+                <div class="search_layer_pc" id="search_layer">
+                    <section class="search_keywords">
+                        <p class="search_title">인기 검색어</p>
+                        <div class="search_keywords">
+                            <span>일본</span>
+                            <span>공항버스</span>
+                        </div>
+                    </section>
+
+                    <section class="search_destinations">
+                        <p class="search_title">인기 여행지</p>
+                        <ul class="destination_list">
+                            <li>
+                                <img src="./images/search/best_search01.jpg" alt="도쿄">
+                                <span>도쿄</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search02.jpg" alt="제주도">
+                                <span>제주도</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search03.jpg" alt="홍콩">
+                                <span>홍콩</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search04.jpg" alt="오사카">
+                                <span>오사카</span>
+                            </li>
+                            <li>
+                                <img src="./images/search/best_search05.jpg" alt="치앙마이">
+                                <span>치앙마이</span>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="search_products">
+                        <p class="search_title">인기 검색 상품</p>
+                        <ul class="product_list">
+                            <li>
+                                <span class="rank">1</span>
+                                <img src="./images/search/pro_search01.jpg" alt="유니버셜">
+                                <div class="product_info">
+                                    <p class="product_name">오사카 유니버셜 재팬 입장권</p>
+                                    <p class="price">89,000원~</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="rank">2</span>
+                                <img src="./images/search/pro_search02.jpg" alt="바르셀로나">
+                                <div class="product_info">
+                                    <p class="product_name">바르셀로나 투어 패키지</p>
+                                    <p class="price">130,000원~</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="rank">3</span>
+                                <img src="./images/search/pro_search03.jpg" alt="제주 프리미엄">
+                                <div class="product_info">
+                                    <p class="product_name">제주도 프리미엄 리무진 여행</p>
+                                    <p class="price">39,000원~</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="rank">4</span>
+                                <img src="./images/search/pro_search04.jpg" alt="후쿠오카">
+                                <div class="product_info">
+                                    <p class="product_name">후쿠오카 온천 여행 패키지</p>
+                                    <p class="price">48,000원~</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+
+                </div>
+
+
+            </div>
+
+            <div class="header_icons_pc">
+                <a href="#!"><i class="fa-regular fa-clock"></i><span>최근 본</span></a>
+                <a href="#!"><i class="fa-regular fa-bookmark"></i><span>찜</span></a>
+            </div>
+            <a href="#!" class="login_signup_btn_pc">로그인 및 회원가입</a>
+        </div>
+
+        <nav class="main_nav_pc">
+            <div class="desktop_menu_toggle">
+                <button id="desktop_full_menu_btn">
+                    <i class="fa-solid fa-bars"></i>
+                    <span>전체메뉴</span>
+                </button>
+            </div>
+            <ul class="desktop_nav_list">
+                <li><a href="#!">해외여행</a></li>
+                <li><a href="#!">국내여행</a></li>
+                <li><a href="#!">항공</a></li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">숙소</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">해외숙소</a></li>
+                        <li><a href="#!">국내숙소</a></li>
+                        <li><a href="#!">한인민박</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">투어·티켓</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">전체</a></li>
+                        <li><a href="#!">액티비티</a></li>
+                        <li><a href="#!">입장권</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">교통</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">렌터카</a></li>
+                        <li><a href="#!">유럽열차</a></li>
+                        <li><a href="#!">크루즈·페리</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">기획전</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">키즈</a></li>
+                        <li><a href="#!">해외 골프</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">이벤트</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">숙박 페스타</a></li>
+                        <li><a href="#!">할인 이벤트</a></li>
+                        <li><a href="#!">국내투어·해외특가</a></li>
+                        <li><a href="#!">호텔특가</a></li>
+                    </ul>
+                </li>
+                <li class="has_desktop_submenu">
+                    <a href="#!">여행준비</a>
+                    <ul class="desktop_submenu">
+                        <li><a href="#!">여행용품</a></li>
+                        <li><a href="#!">여행자 보험</a></li>
+                        <li><a href="#!">유심·이심</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="full_desktop_menu" id="fullDesktopMenu">
+            <div class="menu_grid_container">
+                <div class="menu_section">
+                    <h3>해외여행</h3>
+                    <ul>
+                        <li><a href="#!">도시별</a></li>
+                        <li><a href="#!">테마별</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>국내여행</h3>
+                    <ul>
+                        <li><a href="#!">제주</a></li>
+                        <li><a href="#!">서울</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>항공</h3>
+                    <ul>
+                        <li><a href="#!">해외항공</a></li>
+                        <li><a href="#!">국내항공</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>투어·티켓</h3>
+                    <ul>
+                        <li><a href="#!">전체</a></li>
+                        <li><a href="#!">액티비티</a></li>
+                        <li><a href="#!">입장권</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>숙소</h3>
+                    <ul>
+                        <li><a href="#!">해외숙소</a></li>
+                        <li><a href="#!">국내숙소</a></li>
+                        <li><a href="#!">한인민박</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>교통</h3>
+                    <ul>
+                        <li><a href="#!">렌터카</a></li>
+                        <li><a href="#!">유럽열차</a></li>
+                        <li><a href="#!">크루즈·페리</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>기획전</h3>
+                    <ul>
+                        <li><a href="#!">키즈</a></li>
+                        <li><a href="#!">해외 골프</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>이벤트</h3>
+                    <ul>
+                        <li><a href="#!">숙박 페스타</a></li>
+                        <li><a href="#!">할인 이벤트</a></li>
+                        <li><a href="#!">국내투어·해외특가</a></li>
+                        <li><a href="#!">호텔특가</a></li>
+                    </ul>
+                </div>
+                <div class="menu_section">
+                    <h3>여행준비</h3>
+                    <ul>
+                        <li><a href="#!">여행용품</a></li>
+                        <li><a href="#!">여행자 보험</a></li>
+                        <li><a href="#!">유심·이심</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <header class="mobile_header">
+        <div class="logo">
+            <a href="../index.html"><img src="./images/logo.svg" alt="Myrealtrip Logo"></a>
+        </div>
+        <div class="header_icon">
+            <div class="search_box">
+                <a href="#!">
+                    <div class="search_icon">
+                        <img src="./images/Search.png" alt="Search Icon">
+                    </div>
+                </a>
+                <div class="mobile_search_layer">
+                    <div class="search_header">
+                        <button class="search_close">✕</button>
+                        <div class="search_input_wrapper">
+                            <input type="text"> <i class="fa-solid fa-magnifying-glass search_icon02"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="search_content">
+                        <p class="search_title">인기 검색어</p>
+                        <div class="search_keywords">
+                            <span>일본</span>
+                            <span>공항버스</span>
+                        </div>
+
+                        <p class="search_title">인기 여행지</p>
+                        <div class="popular_places">
+                            <div>
+                                <img src="./images/search/best_search01.jpg" alt="">
+                                <p>도쿄</p>
+                            </div>
+                            <div>
+                                <img src="./images/search/best_search02.jpg" alt="">
+                                <p>제주도</p>
+                            </div>
+                            <div>
+                                <img src="./images/search/best_search03.jpg" alt="">
+                                <p>홍콩</p>
+                            </div>
+                            <div class="popular_places_tab">
+                                <div>
+                                    <img src="./images/search/best_search04.jpg" alt="">
+                                    <p>오사카</p>
+                                </div>
+                                <div>
+                                    <img src="./images/search/best_search05.jpg" alt="">
+                                    <p>치앙마이</p>
+                                </div>
+                                <div>
+                                    <img src="./images/search/best_search06.jpg" alt="">
+                                    <p>파리</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <p class="search_title">인기 검색 상품</p>
+                        <div class="popular_products">
+
+                            <div class="product_item" data-rank="1">
+                                <img src="./images/search/pro_search01.jpg" alt="">
+                                <div>
+                                    <p>오사카 유니버셜 재팬 입장권</p>
+                                    <span>89,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="2">
+                                <img src="./images/search/pro_search02.jpg" alt="">
+                                <div>
+                                    <p>바르셀로나 투어 패키지</p>
+                                    <span>130,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="3">
+                                <img src="./images/search/pro_search03.jpg" alt="">
+                                <div>
+                                    <p>제주도 프리미엄 리무진 여행</p>
+                                    <span>39,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="4">
+                                <img src="./images/search/pro_search04.jpg" alt="">
+                                <div>
+                                    <p>후쿠오카 온천 여행 패키지</p>
+                                    <span>48,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="5">
+                                <img src="./images/search/pro_search05.jpg" alt="">
+                                <div>
+                                    <p>상하이 야경관람 투어</p>
+                                    <span>64,000원 ~</span>
+                                </div>
+                            </div>
+
+                            <div class="product_item" data-rank="6">
+                                <img src="./images/search/pro_search06.jpg" alt="">
+                                <div>
+                                    <p>파리 에펠탑 우정여행 패키지</p>
+                                    <span>82,000원 ~</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="bell">
+                <a href="#!"><img src="./images/Bell.png" alt="Bell Icon"></a>
+            </div>
+            <div class="cart">
+                <a href="#!">
+                    <img src="./images/Shopping bag.png" alt="Shopping Bag Icon">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="gnb_outer mobile_gnb">
+        <ul class="gnb">
+            <li><a href="#!">해외여행</a></li>
+            <li><a href="#!">국내여행</a></li>
+            <li><a href="#!">항공</a></li>
+            <li><a href="#!">숙소</a></li>
+            <li><a href="#!">투어·티켓</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="bottom_nav">
+        <button id="menu_btn"><i class="fa-solid fa-bars"></i><span>전체메뉴</span></button>
+        <button><i class="fa-regular fa-heart"></i><span>찜한 상품</span></button>
+        <button><i class="fa-solid fa-house"></i><span>홈</span></button>
+        <button><i class="fa-regular fa-clock"></i><span>최근 본 상품</span></button>
+        <button><i class="fa-regular fa-user"></i><span>마이페이지</span></button>
+    </div>
+
+    <div class="side_menu" id="sideMenu">
+        <div class="menu_header">
+            <button id="close_btn">✕</button>
+        </div>
+        <ul class="menu_list">
+            <li>
+                <button class="accordion">해외여행</button>
+            </li>
+            <li>
+                <button class="accordion">국내여행</button>
+            </li>
+            <li>
+                <button class="accordion">항공</button>
+            </li>
+            <li>
+                <button class="accordion">투어·티켓</button>
+            </li>
+            <li>
+                <button class="accordion">숙소<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">해외숙소</a></li>
+                    <li><a href="#!">국내숙소</a></li>
+                    <li><a href="#!">한인민박</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">교통<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">렌터카</a></li>
+                    <li><a href="#!">유럽열차</a></li>
+                    <li><a href="#!">크루즈·페리</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">기획전<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">키즈</a></li>
+                    <li><a href="#!">해외 골프</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">이벤트<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">숙박 페스타</a></li>
+                    <li><a href="#!">할인 이벤트</a></li>
+                    <li><a href="#!">국내투어·해외특가</a></li>
+                    <li><a href="#!">호텔특가</a></li>
+                </ul>
+            </li>
+            <li>
+                <button class="accordion">여행준비<i class="fa-solid fa-chevron-down"></i></button>
+                <ul class="submenu">
+                    <li><a href="#!">여행용품</a></li>
+                    <li><a href="#!">여행자 보험</a></li>
+                    <li><a href="#!">이심·유심</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!--  -->
+
+    <section class="sub_banner">
+        <img src="./images/sub_banner.jpg" alt="">
+    </section>
+
+    <div class="sub_title">
+        <p>다카마쓰로 떠나는</p>
+        <p>마이리얼트립만의 혜택</p>
+    </div>
+
+    <section class="benefit_box">
+
+        <div class="benefit">
+            <div class="bn_img">
+                <img src="./images/benefit01.png" alt="">
+            </div>
+            <div class="bn_txt">
+                <p>복잡한 예약은 NO!</p>
+                <p>관광지 주변, 안전하고 편안한 제휴호텔 예약</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <div class="bn_img">
+                <img src="./images/benefit02.png" alt="">
+            </div>
+            <div class="bn_txt">
+                <p>선착순 특가 항공권</p>
+                <p>인천 - 다카마쓰 왕복 항공권을 선착순 1000명 제공</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <div class="bn_img">
+                <img src="./images/benefit03.png" alt="">
+            </div>
+            <div class="bn_txt">
+                <p>현지 먹방 투어!</p>
+                <p>한국인 입맛에 맞춤형! 흔하지 않은 현지음식 코스 제공</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <div class="bn_img">
+                <img src="./images/benefit04.png" alt="">
+            </div>
+            <div class="bn_txt">
+                <p>자유로운 쇼핑</p>
+                <p>쇼핑샵 구매 강요 NO ! 자유로운 쇼핑일정으로 개인의 취향에 맞는 기념품 쇼핑</p>
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <section class="sub_intro_box">
+        <div class="sub_title">
+            <p>매력적인 시골 감성과 예술을 담은</p>
+            <p>일본 소도시, 다카마쓰</p>
+        </div>
+
+        <div class="sub_intro_wrap">
+            <div class="sub_intro">
+                <div class="si_img">
+                    <img src="./images/sub_attraction01.jpg" alt="">
+                </div>
+                <div class="si_txt">
+                    <p>전통미 가득한 일본정원, 리츠린 정원</p>
+                    <p>다카마쓰 대표 명소 리츠린 정원은 에도시대부터 사랑받아온 정원으로, 아름다운 연못과 다리가 어우러진 산책명소예요.</p>
+                </div>
+            </div>
+
+            <div class="sub_intro">
+                <div class="si_img">
+                    <img src="./images/sub_attraction02.jpg" alt="">
+                </div>
+                <div class="si_txt">
+                    <p>예술이 살아있는 섬, 나오시마</p>
+                    <p>현대 미술관과 야외 작품들이 조용한 바다 마을 곳곳에 스며든, 감성과 여유를 함께 누릴 수 있는 예술섬이에요.</p>
+                </div>
+            </div>
+
+            <div class="sub_intro">
+                <div class="si_img">
+                    <img src="./images/sub_attraction03.jpg" alt="">
+                </div>
+                <div class="si_txt">
+                    <p>우동의 본고장 다운, 쫄깃한 면발의 사누키 우동</p>
+                    <p>카가와현 명물 NO.1은 단연코 우동이라고 말할 수 있는 탱글한 수타면과 깔끔한 이리코 육수의 조합이 깊은 풍미를 경험해보세요!</p>
+                </div>
+            </div>
+
+            <div class="sub_intro si_last">
+                <div class="si_img">
+                    <img src="./images/sub_attraction04.jpg" alt="">
+                </div>
+                <div class="si_txt">
+                    <p>천천히 쉬어가는 온천길 고토히라 온천마을</p>
+                    <p>곤피라 신사 오르막길 따라 료칸과 온천이 이어 소도시 특유의 정취를 느끼며 거닐거나 일본 전통 온천을 즐길 수 있어요.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <section class="sub_deal_box sub_deal_box_mobile">
+        <div class="sub_title deal_title">
+            <div class="deal_bg">
+                <img src="./images/gradient.png" alt="">
+            </div>
+            <div class="deal_inner">
+                <div class="deal_logo">
+                    <div class="logo_white">
+                        <img src="./images/logo_white.png" alt="">
+                    </div>
+                    <p class="deal_x">X</p>
+                    <p>카가와현</p>
+                </div>
+                <p class="deal_txt">인천 - 다카마쓰 직항 특가 항공권 오픈!</p>
+            </div>
+        </div>
+
+        <div class="sub_deal">
+            <div class="sd_content_wrapper">
+                <div class="flight_info_main">
+                    <div class="sd_content_top">
+                        <p>인천 ICN</p>
+                        <i class="fa-solid fa-plane"></i>
+                        <p>다카마쓰 TAK</p>
+                    </div>
+                    <p class="sd_date">탑승 기간 : 25년 6월 1일 ~ 7월 24일</p>
+                </div>
+
+                <div class="flight_schedule_area">
+                    <p class="sd_schedule_title">취항 스케줄</p>
+                    <div class="flight_schedule_detail">
+                        <p class="sd_start_tab"><a href="#!">출발편</a></p>
+                        <div class="flight_row">
+                            <p class="sd_start"><a href="#!">출발편</a></p>
+                            <div class="flight_txt_wrap">
+                                <p class="flight_info"><strong>ICN </strong> 08:45</p>
+                                <i class="fa-solid fa-plane flight_info"></i>
+                                <p class="flight_info"><strong>TAK </strong> 10:30</p>
+                                <p class="flight_info">1시간 45분 소요</p>
+                            </div>
+                        </div>
+                        <p class="sd_start_tab"><a href="#!">오는편</a></p>
+                        <div class="flight_row">
+                            <p class="sd_start"><a href="#!">오는편</a></p>
+                            <div class="flight_txt_wrap">
+                                <p class="flight_info"><strong>TAK </strong> 12:30</p>
+                                <i class="fa-solid fa-plane flight_info"></i>
+                                <p class="flight_info"><strong>ICN </strong> 13:05</p>
+                                <p class="flight_info">1시간 35분 소요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="sd_price">
+            <p>89,900원부터</p>
+            <p>*성인 1인 총액 요금(왕복)</p>
+        </div>
+        <div class="sd_btn">
+            <a href="#!">특가 항공권 예약하기</a>
+        </div>
+    </section>
+
+    <section class="sub_deal_box sub_deal_box_pc">
+        <div class="deal_inner2">
+            <div class="deal_logo">
+                <div class="logo_white">
+                    <img src="./images/logo.svg" alt="">
+                </div>
+                <p class="deal_x">X</p>
+                <p>카가와현</p>
+            </div>
+            <p class="deal_txt">인천 - 다카마쓰 직항 특가 항공권 오픈!</p>
+        </div>
+        <div class="deal_pc_inner_box">
+            <div class="deal_pc_top_banner">
+                <div class="deal_bg_pc">
+                    <img src="images/deal_bg.jpg" alt="딜 배경 이미지">
+                </div>
+                <div class="deal_inner_pc">
+                    <h3 class="deal_title_pc">Myrealtrip X 카가와현</h3>
+                </div>
+            </div>
+
+            <div class="deal_pc_content_area">
+                <div class="deal_pc_flight_main_info">
+                    <div class="sd_content_top_pc">
+                        <p>인천 ICN</p>
+                        <i class="fa-solid fa-plane"></i>
+                        <p>다카마쓰 TAK</p>
+                    </div>
+                    <p class="sd_date_pc">탑승 기간 : 25년 6월 1일 ~ 7월 24일</p>
+                </div>
+
+                <div class="deal_pc_schedule_buttons">
+                    <p class="deal_schedule_title_pc">취항 스케줄</p>
+                    <div class="deal_flight_schedule_detail_pc">
+                        <p class="sd_start_pc"><a href="#!">출발편</a></p>
+                        <p class="sd_start_pc"><a href="#!">오는편</a></p>
+                    </div>
+                </div>
+
+                <div class="sd_action_area_pc">
+                    <div class="sd_price_pc">
+                        <p>89,900원부터</p>
+                        <p>*성인 1인 총액 요금(왕복)</p>
+                    </div>
+                    <div class="sd_btn_pc">
+                        <a href="#!">특가 항공권 예약하기</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div class="content_wrap">
+        <section class="sub_tour_box">
+            <div class="sub_title">
+                <p>다카마쓰 인기 투어·티켓</p>
+            </div>
+
+            <div class="sub_tour_wrap">
+                <div class="sub_tour">
+                    <div class="st_img">
+                        <img src="./images/sub_tour01.jpg" alt="">
+                        <input type="checkbox" id="hd_wish1" class="hd_wish_check">
+                        <label for="hd_wish1" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="st_txt">
+                        <p>가가와 조이 패스 1Week Free Pass (3시설)</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>4.3(976)</p>
+                        <p>34,300원</p>
+                        <p>다카마쓰 · 입장권</p>
+                    </div>
+                </div>
+                <div class="sub_tour">
+                    <div class="st_img">
+                        <img src="./images/sub_tour02.jpg" alt="">
+                        <input type="checkbox" id="hd_wish2" class="hd_wish_check">
+                        <label for="hd_wish2" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="st_txt">
+                        <p>JR ALL 시고쿠 레일패스 3, 4, 5, 7일권(성인/아동)</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>4.5(400)</p>
+                        <p>56,600원</p>
+                        <p>시고쿠 · 교통편의</p>
+                    </div>
+                    <div class="st_tag">
+                        <p>최저가 보장제</p>
+                    </div>
+
+                </div>
+                <div class="sub_tour st_mobile">
+                    <div class="st_img">
+                        <img src="./images/sub_tour03.jpg" alt="">
+                        <input type="checkbox" id="hd_wish3" class="hd_wish_check">
+                        <label for="hd_wish3" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="st_txt">
+                        <p>에디 오나루토 브리지 메모리얼 홀 티켓</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>5.0(10)</p>
+                        <p>1,800원</p>
+                        <p>다카마쓰 · 입장권</p>
+                    </div>
+                </div>
+                <div class="sub_tour st_mobile">
+                    <div class="st_img">
+                        <img src="./images/sub_tour04.jpg" alt="">
+                        <input type="checkbox" id="hd_wish4" class="hd_wish_check">
+                        <label for="hd_wish4" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="st_txt">
+                        <p>시코쿠 아쿠아리움 입장권</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>4.7(20)</p>
+                        <p>24,400원</p>
+                        <p>시고쿠 · 입장권</p>
+                    </div>
+                    <div class="st_tag">
+                        <p>최저가 보장제</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="st_btn">
+                <a href="#!">전체보기</a>
+            </div>
+
+        </section>
+
+
+        <section class="sub_hotel_box">
+            <div class="sub_title">
+                <p>다카마쓰 인기 숙소</p>
+            </div>
+
+            <div class="sh_wrap">
+                <div class="sub_hotel">
+                    <div class="sh_img">
+                        <img src="./images/sub_lodging01.jpg" alt="">
+                        <input type="checkbox" id="hd_wish5" class="hd_wish_check">
+                        <label for="hd_wish5" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="sh_txt">
+                        <p>도미 인 다카마츠추오코엔마에 핫 스프링</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>4.6(958)</p>
+                        <span>21%</span>
+                        <p class="sh_first">154,369원</p>
+                        <p class="sh_first02">다카마쓰 · 숙박</p>
+                    </div>
+
+                    <div class="sh_tag">
+                        <p>인기상품</p>
+                    </div>
+
+
+
+                </div>
+
+                <div class="sub_hotel">
+                    <div class="sh_img">
+                        <img src="./images/sub_lodging02.jpg" alt="">
+                        <input type="checkbox" id="hd_wish6" class="hd_wish_check">
+                        <label for="hd_wish6" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="sh_txt">
+                        <p>도미 인 다카마츠</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>4.3(976)</p>
+                        <p>132,369원</p>
+                        <p>다카마쓰 · 숙박</p>
+                    </div>
+
+
+                </div>
+
+                <div class="sub_hotel sh_mobile">
+                    <div class="sh_img">
+                        <img src="./images/sub_lodging03.jpg" alt="">
+                        <input type="checkbox" id="hd_wish7" class="hd_wish_check">
+                        <label for="hd_wish7" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="sh_txt">
+                        <p>다이와로이넷 호텔 다카마쓰</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>4.3(990)</p>
+                        <p>124,369원</p>
+                        <p>다카마쓰 · 숙박</p>
+                    </div>
+
+                </div>
+
+                <div class="sub_hotel sh_mobile">
+                    <div class="sh_img">
+                        <img src="./images/sub_lodging04.jpg" alt="">
+                        <input type="checkbox" id="hd_wish8" class="hd_wish_check">
+                        <label for="hd_wish8" class="hd_wish">
+                            <img src="./images/bookmark40.png" alt="">
+                        </label>
+                    </div>
+                    <div class="sh_txt">
+                        <p>호텔 윙 인터내셔널 다카마쓰</p>
+                        <i class="fa-solid fa-star sub_star"></i>
+                        <p>4.5(464)</p>
+                        <p>91,897원</p>
+                        <p>다카마쓰 · 숙박</p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="st_btn">
+                <a href="#!">전체보기</a>
+            </div>
+
+        </section>
+    </div>
+
+
+
+    <section class="similar_box">
+        <div class="sub_title">
+            <p>비슷한 여행 기획전</p>
+        </div>
+        <div class="similar_wrap">
+
+            <div class="similar">
+                <div class="sm_img">
+                    <img src="./images/sub_similar01.jpg" alt="">
+                </div>
+                <div class="sm_txt">
+                    <p>특별한 스페인,</p>
+                    <p>프라이빗 차량투어</p>
+                    <div class="sm_hash">
+                        <p>#스페인</p>
+                        <p>#프라이빗</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="similar reverse">
+                <div class="sm_img">
+                    <img src="./images/sub_similar02.jpg" alt="">
+                </div>
+                <div class="sm_txt">
+                    <p>치앙마이로 떠나는</p>
+                    <p>다채로운 여행</p>
+                    <div class="sm_hash">
+                        <p>#치앙마이</p>
+                        <p>#힐링여행</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="similar">
+                <div class="sm_img">
+                    <img src="./images/sub_similar03.jpg" alt="">
+                </div>
+                <div class="sm_txt">
+                    <p>오키나와에서</p>
+                    <p>시원한 여름을!</p>
+                    <div class="sm_hash">
+                        <p>#오키나와</p>
+                        <p>#여름휴가</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="similar reverse">
+                <div class="sm_img">
+                    <img src="./images/sub_similar04.jpg" alt="">
+                </div>
+                <div class="sm_txt">
+                    <p>미야코지마 해변</p>
+                    <p>스냅투어</p>
+                    <div class="sm_hash">
+                        <p>#미야코지마</p>
+                        <p>#인생샷</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <footer class="footer">
+        <div class="notice_area">
+            <strong class="notice_title">공지사항</strong>
+
+            <div class="notice_slider">
+                <ul class="notice_items">
+                    <li>항공권 취소/변경 및 접수시간 변경</li>
+                    <li>여행자 보험 관련 유의사항 안내</li>
+                    <li>시스템 점검 안내 (7/3 00:00~04:00)</li>
+                    <li>고객센터 전화 상담 일시 중단</li>
+                </ul>
+            </div>
+
+            <div class="notice_controls">
+                <button class="notice_btn prev" aria-label="이전">
+                    <button class="notice_btn prev" aria-label="이전"><</button>
+                            <button class="notice_btn toggle" aria-label="재생/멈춤">▶</button>
+                            <button class="notice_btn next" aria-label="다음">></button>
+                            <button class="notice_btn more" aria-label="더보기">+</button>
+            </div>
+        </div>
+        <div class="footer_top">
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>고객지원실 운영안내</summary>
+                    <p>채팅상담 | 연중무휴 24시간</p>
+                    <p>유선상담 | 연중무휴 09:00~18:00 📞 1670-8208</p>
+                </details>
+
+                <div class="pc_only">
+                    <h4>고객지원실 운영안내</h4>
+                    <p>채팅상담 연중무휴 24시간</p>
+                    <p>유선상담 연중무휴 09:00~18:00</p>
+                    <p>유선상담 <strong>1670-8208</strong></p>
+                    <button class="inquiry_btn">문의하기</button>
+                </div>
+            </div>
+
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>소개</summary>
+                    <p>회사소개</p>
+                    <p>채용</p>
+                    <p>공고</p>
+                </details>
+                <div class="pc_only">
+                    <h4>소개</h4>
+                    <ul>
+                        <li><a href="#">회사소개</a></li>
+                        <li><a href="#">채용</a></li>
+                        <li><a href="#">공고</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>파트너</summary>
+                    <p>파트너 홈</p>
+                    <p>제휴 문의</p>
+                    <p>광고 문의</p>
+                </details>
+                <div class="pc_only">
+                    <h4>파트너</h4>
+                    <ul>
+                        <li><a href="#">파트너 홈</a></li>
+                        <li><a href="#">제휴 문의</a></li>
+                        <li><a href="#">광고 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_section">
+                <details class="mobile_only">
+                    <summary>지원</summary>
+                    <p>공지사항 / FAQ</p>
+                    <p>최저가 보장제</p>
+                </details>
+                <div class="pc_only">
+                    <h4>지원</h4>
+                    <ul>
+                        <li><a href="#">공지사항/FAQ</a></li>
+                        <li><a href="#">최저가 보장제</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer_bottom">
+            <div class="footer_links">
+                <a href="#">이용약관</a>
+                <a href="#">개인정보처리방침</a>
+                <a href="#">취소 및 환불정책</a>
+            </div>
+            <div class="footer_links02">
+                <a href="#!">회사소개</a>
+                <a href="#!">보상책임</a>
+            </div>
+            <div class="footer_social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-apple"></i>
+                <i class="fa-brands fa-google-play"></i>
+                <select>
+                    <option>한국어</option>
+                    <option>English</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="footer_last">
+            <p>상호명 (주)마이리얼트립 | 대표 이동건 | 개인정보보호책임자 김형석 | 사업자등록번호 209-81-55339 사업자정보확인 | 통신판매업신고번호 2019-서울서초-0260 |
+                관광사업등록번호 : 제2019-3호
+                주소 서울특별시 서초구 강남대로 311, 18층 1729호(서초동, 한화생명보험빌딩) | 이메일 help@myrealtrip.com | 마케팅 문의
+                marketing@myrealtrip.com
+                제휴 문의 partnership@myrealtrip.com | 호스팅 서비스 제공자 : (주)마이리얼트립<br>
+
+                자사는 서울특별시관광협회 공제영업보증보험에 가입되어 있습니다. 영업보증보험: 1.5억원 / 기획여행보증: 2억원
+                마이리얼트립은 통신판매중개자이며 통신판매의 당사자가 아닙니다. 따라서 상품·거래정보 및 거래에 대하여 책임을 지지않습니다.
+                부득이한 사정에 의해 확정된 여행일정이 변경되는 경우 여행자의 사전 동의를 받습니다.<br>
+
+                (주)마이리얼트립이 소유, 운영, 관리하는 웹사이트 및 앱 내의 상품, 판매자 정보, 이벤트 정보, 디자인, UI 등을 포함한 일체의 콘텐츠에 대한 무단 복제, 배포, 전송, 스크래핑
+                등의 행위는 저작권법 등 관련 법령에 의하여 엄격히 금지됩니다.
+
+            </p>
+        </div>
+
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
