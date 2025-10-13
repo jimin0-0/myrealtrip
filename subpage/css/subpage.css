@@ -621,7 +621,6 @@ body {
         display: none;
     }
 
-
     .sd_start_tab {
         display: block;
         padding: 3px 15px;
@@ -642,6 +641,7 @@ body {
 
 
 /* ------ PC 이상  ------ */
+
 @media all and (min-width:769px) {
 
     .deal_bg_pc img {

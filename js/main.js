@@ -98,6 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* -------------------------- 인기여행지 호버 -------------------------- */
+
   const bestItems = document.querySelectorAll('.best_wrap .best');
   bestItems.forEach(item => {
     item.addEventListener('mouseenter', () => {
@@ -107,8 +108,9 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* -------------------------- 핫딜 타이머 -------------------------- */
+
   const timeDisplays = document.querySelectorAll('.hot_deal_time p, .hd_time_pc p');
-  const endTime = new Date('2025-07-23T12:00:00');
+  const endTime = new Date('2025-11-01T12:00:00');
 
   function updateCountdown() {
     const now = new Date();
@@ -133,6 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const timer = setInterval(updateCountdown, 1000);
 
   /* -------------------------- 여행지 소개 중앙 정렬 -------------------------- */
+
   const wrap = document.querySelector('.trip_intro_wrap');
   const main = document.querySelector('.trip_intro_main');
   if (wrap && main) {
@@ -141,6 +144,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* -------------------------- MBTI 탭 -------------------------- */
+
   const tabButtons = document.querySelectorAll('.mbti_tab_btn');
   const tabContents = document.querySelectorAll('.mbti_tab_content');
 
@@ -157,33 +161,34 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* -------------------------- Swiper - 추억앨범 -------------------------- */
-const mobileSwiper = new Swiper('.mySwiper', {
-  loop: true,
-  slidesPerView: 3,
-  spaceBetween: -160,
-  centeredSlides: true,
-  effect: 'coverflow',
-  coverflowEffect: {
-    rotate: 0,
-    stretch: -20,
-    depth: 100,
-    modifier: 1,
-    slideShadows: false,
-  },
-});
 
-// PC 일반 슬라이더
-const pcSwiper = new Swiper('.album_pc_swiper', {
-  loop: true,
-  slidesPerView: 4,
-  spaceBetween: 10,
-  navigation: {
-    nextEl: '.pc-next',
-    prevEl: '.pc-prev',
-  },
-  centeredSlides: false,
-  effect: 'slide',
-});
+  const mobileSwiper = new Swiper('.mySwiper', {
+    loop: true,
+    slidesPerView: 3,
+    spaceBetween: -160,
+    centeredSlides: true,
+    effect: 'coverflow',
+    coverflowEffect: {
+      rotate: 0,
+      stretch: -20,
+      depth: 100,
+      modifier: 1,
+      slideShadows: false,
+    },
+  });
+
+  // PC 일반 슬라이더
+  const pcSwiper = new Swiper('.album_pc_swiper', {
+    loop: true,
+    slidesPerView: 4,
+    spaceBetween: 10,
+    navigation: {
+      nextEl: '.pc-next',
+      prevEl: '.pc-prev',
+    },
+    centeredSlides: false,
+    effect: 'slide',
+  });
 
 
   /* -------------------------- 리뷰 Swiper -------------------------- */
@@ -211,6 +216,7 @@ const pcSwiper = new Swiper('.album_pc_swiper', {
   });
 
   /* -------------------------- 푸터 공지 슬라이드 -------------------------- */
+  
   const noticeList = document.querySelector('.notice_items');
   const notices = document.querySelectorAll('.notice_items li');
   const toggleBtn = document.querySelector('.notice_btn.toggle');
