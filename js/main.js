@@ -110,7 +110,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* -------------------------- 핫딜 타이머 -------------------------- */
 
   const timeDisplays = document.querySelectorAll('.hot_deal_time p, .hd_time_pc p');
-  const endTime = new Date('2025-11-01T12:00:00');
+  const endTime = new Date('2026-01-30T12:00:00');
 
   function updateCountdown() {
     const now = new Date();
